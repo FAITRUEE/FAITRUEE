@@ -47,7 +47,7 @@
 | 2026.03~06 | 📖 온점 | 영남대 인공지능 | 5인 | AI · Backend (팀장) |
 | 2026.06~07 | 🎯 NowWhat | 영남대 AI 부트캠프 | 1인 | Fullstack |
 | 2026.07~08 | 🔔 공지캐치 | UMC 10기 | 8인 | Backend |
-| 2026.09~ | 🏙️ 타운시그널 🚧 | 영남대 AI서비스프로젝트 | 5인 | CTO · AI · 배포 |
+| 2026.09~ | 🏙️ 타운시그널 🚧 | 영남대 AI서비스프로젝트 · Y.A.B 해커톤 | 5인 | CTO · AI · 배포 |
 | 2026.09~10 | 📊 돈독 | iM뱅크 아카데미 9기 | 5인 | Data Analysis · Dashboard |
 | 2026.10 | 💠 One Action 🏆 | SoftBank Hackathon 2026 | 4인 | CI/CD · Deployment |
 | 2026.10~11 | ☀️ 눈치 | iM뱅크 아카데미 9기 | 4인 | AI · Fullstack (팀장) |
@@ -269,10 +269,14 @@
 - Spring 뼈대를 FastAPI 구조(api · batch · common)로 교체하고 배포 파이프라인 직접 구축
 - CI 통과 커밋만 ECR → EC2 자동 배포, 헬스체크 실패 시 직전 버전으로 자동 롤백 · 배포 중에만 SSH 개방 · 최소 권한 IAM
 - 배치가 예측 결과(425개 동 × 100개 업종)를 미리 계산하고 요청 시엔 조회만 하는 구조 설계
-- 매출(모델 A) · 생존(모델 B) 예측 모델과 추천 순위 백테스트 구현
+- 매출 예측(XGBoost 분위수 회귀) — R² 0.94, 지난 분기 값 그대로보다 오차 13%↓
+- 영업 유지 예측(XGBoost 생존분석) — C-index 0.67, 1 · 2 · 3년 영업 유지 확률이 실제와 3%p 이내
+- 과거 시점을 재현한 백테스트로 추천 점수 비율(매출 60 · 영업 유지 30 · 성장세 10) 결정
+- 2026 Y.A.B 해커톤(11/29, 영남대) 발표 — 시연 조건에서 지원금을 더하면 갈 수 있는 구 13 → 24곳, 추천 1~3위가 모두 지원금으로 후보에 들어옴
 
-**Stack** · Python · FastAPI · PostgreSQL · React · Docker · GitHub Actions · AWS (ECR · EC2)
+**Stack** · Python · FastAPI · XGBoost · PostgreSQL · React · Docker · GitHub Actions · AWS (ECR · EC2)
 
+[![Demo](https://img.shields.io/badge/Demo-live-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://town-signal.vercel.app)
 [![Server](https://img.shields.io/badge/GitHub-Server-30363d?style=flat-square&logo=github)](https://github.com/Town-Signal/TownSignalServer)
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/Town-Signal/TownSignalFE)
 
