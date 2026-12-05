@@ -47,7 +47,7 @@
 | 2026.03~06 | 📖&nbsp;온점 | 영남대 인공지능 | 5인 | AI&nbsp;·&nbsp;Backend&nbsp;(팀장) |
 | 2026.06~07 | 🎯&nbsp;NowWhat | 영남대 AI 부트캠프 | 1인 | Fullstack |
 | 2026.07~08 | 🔔&nbsp;공지캐치 | UMC 10기 | 8인 | Backend |
-| 2026.09~ | 🏙️&nbsp;타운시그널&nbsp;🚧 | 영남대 AI서비스프로젝트<br/>Y.A.B 해커톤 **장려상** | 5인 | CTO&nbsp;·&nbsp;AI&nbsp;·&nbsp;배포 |
+| 2026.09~ | 🏙️&nbsp;타운시그널&nbsp;🏆 | 영남대 AI서비스프로젝트 | 5인 | CTO&nbsp;·&nbsp;AI&nbsp;·&nbsp;배포 |
 | 2026.09~10 | 📊&nbsp;돈독 | iM뱅크 아카데미 9기 | 5인 | Data&nbsp;Analysis&nbsp;·&nbsp;Dashboard |
 | 2026.10 | 💠&nbsp;One&nbsp;Action&nbsp;🏆 | SoftBank Hackathon 2026 | 4인 | CI/CD&nbsp;·&nbsp;Deployment |
 | 2026.10~11 | ☀️&nbsp;눈치 | iM뱅크 아카데미 9기 | 4인 | AI&nbsp;·&nbsp;Fullstack&nbsp;(팀장) |
@@ -260,7 +260,7 @@
 </details>
 
 <details>
-<summary><b>🏙️ 타운시그널 (TownSignal)</b> — 청년 예비창업자 창업 입지 역산 추천 서비스 &nbsp;🚧</summary>
+<summary><b>🏙️ 타운시그널 (TownSignal)</b> — 청년 예비창업자 창업 입지 역산 추천 서비스 🏆</summary>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/ts_main.jpg" alt="대시보드 — 조건으로 입지 추천"/><br/><sub>대시보드 — 조건으로 입지 추천</sub></td>
