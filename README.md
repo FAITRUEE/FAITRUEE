@@ -51,6 +51,7 @@
 | 2026.09~10 | 📊&nbsp;돈독 | iM뱅크 아카데미 9기 | 5인 | Data&nbsp;Analysis&nbsp;·&nbsp;Dashboard |
 | 2026.10 | 💠&nbsp;One&nbsp;Action&nbsp;🏆 | SoftBank Hackathon 2026 | 4인 | CI/CD&nbsp;·&nbsp;Deployment |
 | 2026.10~11 | ☀️&nbsp;눈치 | iM뱅크 아카데미 9기 | 4인 | AI&nbsp;·&nbsp;Fullstack&nbsp;(팀장) |
+| 2026.12~ | 🐦‍⬛&nbsp;WhiteEye | iM뱅크 아카데미 9기 | 5인 | 진행&nbsp;중 |
 
 <sub>▼ 프로젝트 이름을 누르면 상세 내용이 펼쳐집니다.</sub>
 
@@ -363,6 +364,30 @@
 [![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/Nunchi-ML/Nunchi-ML_AI)
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/Nunchi-ML/Nunchi-ML_BE)
 [![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/Nunchi-ML)
+
+</details>
+
+<details>
+<summary><b>🐦‍⬛ WhiteEye (백안)</b> — 시계열 그래프 딥러닝 기반 자금세탁 의심거래 탐지 · 심사 지원 AI (진행 중)</summary>
+
+<img src="assets/projects/we_main.png" alt="WhiteEye 배너"/>
+
+> 계좌 사이의 돈 흐름을 그래프로 보고, 시간에 따라 바뀌는 관계를 학습해 자금세탁 의심거래를 먼저 골라 주는 딥러닝 프로젝트<br/>
+> 5인 팀 · 2026.12.8 ~ 12.18 · 역할은 진행 중
+
+- **핵심 질문** — 같은 수의 거래를 검토할 때, 그래프 딥러닝은 그래프 통계를 넣은 머신러닝보다 더 많은 자금세탁 거래를 찾아낼 수 있을까?
+- 데이터 — IBM AMLworld HI-Small (합성 거래 약 508만 건, 자금세탁 라벨 약 0.1%), 시간순 분할로 미래 정보 누수 차단
+- 비교 실험 — 규칙 → LightGBM · MLP → **LightGBM + 그래프 통계** → GraphSAGE · GAT → Temporal GNN, 모두 같은 평가 코드로
+- 성과 지표는 정확도가 아니라 **PR-AUC · Recall@K** — 상위 K건 검토에서 몇 건을 잡았나
+- 산출물 — 재현 가능한 학습 코드 · 비교 실험 보고서 · 의심거래 심사 대시보드
+
+**Stack** · Python · PyTorch · PyTorch Geometric · LightGBM · Polars · FastAPI · Cytoscape.js
+
+[![Site](https://img.shields.io/badge/Site-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-4CAF50?style=flat-square&logo=githubpages&logoColor=white)](https://whiteeye-dl.github.io/)
+[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_AI)
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_BE)
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_FE)
+[![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL)
 
 </details>
 
