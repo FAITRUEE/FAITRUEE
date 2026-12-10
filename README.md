@@ -132,8 +132,8 @@
 <summary><b>💡 AI 코드 계보 추적 시스템</b> — AI 생성 코드 신뢰 추적 아이디어</summary>
 
 <table><tr>
-<td width="50%"><img src="assets/projects/gca_main.gif" alt="계보 그래프 데모"/><br/><sub>계보 그래프 데모</sub></td>
-<td width="50%"><img src="assets/projects/gca_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+<td width="50%"><img src="assets/projects/gca_lineage.png" alt="계보 그래프 데모"/><br/><sub>계보 그래프 데모</sub></td>
+<td width="50%"><img src="assets/projects/gca_experiments.png" alt="GCA 서명 실험 — 위변조를 잡아 RISKY 판정"/><br/><sub>서명 시뮬레이터 — 위변조 탐지 실험</sub></td>
 </tr></table>
 
 > 바이브 코딩에서 AI가 만든 코드의 출처·맥락·신뢰도를 추적하는 시스템 제안
@@ -141,10 +141,12 @@
 - 생성 맥락 서명(GCA), 세션 단위 계보 추적, 위험 전파 경로 분석 설계
 - DAG 기반 계보 그래프 시각화 데모 (신뢰 등급별 색상)
 - GCA 서명 시뮬레이터(SHA-256 / HMAC), 신뢰 점수 계산기 제작
+- 서명 시뮬레이터에 실험 4종 — 주석만 수정 · 로직 변경 · 기록 위변조 · 검토자 추가를 버튼으로 확인
 - 기획 문서 5편 작성 (문제 정의 → 원인 분석 → 개선안 → 시나리오 → 확장)
 
 **Stack** · HTML · JavaScript
 
+[![Demo](https://img.shields.io/badge/Demo-GitHub_Pages-16283C?style=flat-square&logo=github)](https://vibe-coding-research.github.io/vibe-coding-improvement/)
 [![Docs](https://img.shields.io/badge/GitHub-Docs-30363d?style=flat-square&logo=github)](https://github.com/vibe-coding-research/vibe-coding-improvement)
 
 </details>
