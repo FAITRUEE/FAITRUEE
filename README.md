@@ -212,9 +212,11 @@
 > 국어 지문으로 문제를 풀고, AI 튜터가 어휘력·독해력을 진단해 맞춤 학습을 제공<br/>
 > PR 60건 이상 기여
 
-- Qwen2.5-3B + QLoRA 파인튜닝으로 국어 지문형 QA 모델 학습, FastAPI AI 서버 총괄
+- Qwen2.5-3B + QLoRA(4bit) 파인튜닝으로 국어 지문형 QA 모델 학습 → Hugging Face 배포<br/>
+  FastAPI 국어 QA API(채점·튜터·커리큘럼·문제 생성) 구현
 - RAG(ChromaDB) AI 튜터, IRT 기반 진단 → 28일 맞춤 커리큘럼 자동 생성
-- 형태소 분석 키워드 + LLM 2단계 하이브리드 채점
+- 키워드 가중치 + LLM 보정 2단계 채점 — 독해 유형별로 키워드 비중을 달리함(사실적 60% ~ 비판적 20%)<br/>
+  LLM 응답을 못 읽으면 키워드 점수로 대신하고, 피드백은 점수 구간별 고정 문구
 - 백엔드 ↔ AI 서버 연동(진단·채점·커리큘럼), 문제 자동 생성 API
 
 **Stack** · FastAPI · Qwen2.5 · QLoRA · ChromaDB · kiwipiepy · Spring Boot
