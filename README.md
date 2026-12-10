@@ -176,16 +176,19 @@
 </details>
 
 <details>
-<summary><b>🧭 진로온 (JinroOn)</b> — AI 기반 전공 적합도 탐색 플랫폼</summary>
+<summary><b>🧭 진로온 (JinroOn)</b> — 데이터로 전공 탐색의 근거를 만드는 웹 플랫폼</summary>
 
 <table><tr>
-<td width="50%"><img src="assets/projects/jinro_main.jpg" alt="전공 적합도 시뮬레이션"/><br/><sub>전공 적합도 시뮬레이션</sub></td>
+<td width="50%"><img src="assets/projects/jinro_result.jpg" alt="탐색형 진단 결과 화면"/><br/><sub>탐색형 진단 결과 화면 (시연용 샘플 데이터)</sub></td>
 <td width="50%"><img src="assets/projects/jinro_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
-> 학과 데이터와 취업 트렌드를 AI로 분석해 맞는 전공을 추천하는 플랫폼
+> 능력을 판정하지 않고, 관심·활동·학습 응답을 근거로 먼저 탐색해볼 전공을 제안하는 플랫폼<br/>
+> 추천은 서버의 규칙으로 계산하고, AI는 그 결과를 근거 자료로 설명만 합니다
 
-- 프론트엔드 메인(코드 약 78%) — 인증·전공진단·역량평가·AI 상담·결과 대시보드 등 10개 도메인 화면
+- 1학기 프론트엔드 메인(1학기 코드의 약 78%) — 인증·전공진단·역량평가·AI 상담·결과 대시보드 등 10개 도메인 화면
+- 2학기 탐색형 진단 재설계 — 안내·질문·결과·후보 비교·탐색 활동·AI 상담·12주 계획·공유·관리자 카탈로그 화면을 처음 구현(관련 파일 42개 중 40개)<br/>
+  백엔드 완성 전엔 mock 어댑터로 화면을 먼저 만들고, 이후 실제 API 계약에 연결 (2026-11-22 릴리스)
 - 페이지별 컴포넌트 구조(`pages/페이지명/components/`)와 Axios 기반 API 레이어 설계
 - 진단 세션 삭제·공유 링크 권한 등 일부 백엔드 API 직접 구현
 - Vercel 프로덕션/스테이징 배포 구성
