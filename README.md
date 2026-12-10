@@ -39,7 +39,7 @@
 | 기간 | 프로젝트 | 소속 | 인원 | 역할 |
 |---|---|---|:---:|---|
 | 2025.09~12 | 📚&nbsp;Let's&nbsp;Study&nbsp;Now | 영남대 소프트웨어공학 | 6인 | Frontend&nbsp;(팀장) |
-| 2026.01~02 | 📋&nbsp;통합&nbsp;협업&nbsp;게시판 | 범일정보 현장실습 | 1인 | Fullstack |
+| 2026.01~09 | 📋&nbsp;통합&nbsp;협업&nbsp;게시판 | 범일정보 현장실습<br/>→ 개인 확장 | 1인 | Fullstack |
 | 2026.01~02 | 🛡️&nbsp;낙상&nbsp;지킴이 | 범일정보 현장실습 | 5인 | Backend&nbsp;·&nbsp;AI&nbsp;(팀장) |
 | 2026.01~03 | 💡&nbsp;AI&nbsp;코드&nbsp;계보&nbsp;추적 | 바이브코딩 AI 공모전 | 2인 | 기획&nbsp;·&nbsp;데모 |
 | 2026.02 | 🎓&nbsp;설스터디&nbsp;🏆 | 블레이버스 해커톤 | 7인 | Backend |
@@ -86,10 +86,14 @@
 <td width="50%"><img src="assets/projects/board_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
-> 게시판, 칸반 보드, AI 작성 도우미를 하나로 합친 협업 툴 (1인 풀스택)
+> 게시판, 칸반 보드, 팀 공동 편집, AI 작성 도우미를 하나로 합친 협업 툴 (1인 풀스택)<br/>
+> 현장실습 과제(CRUD 게시판)로 시작해 실습 뒤 실시간 기능까지 혼자 확장
 
 - Spring Boot REST API 설계·구현, JWT 인증/인가
 - `@dnd-kit` 드래그 앤 드롭 칸반 보드 (TODO · IN_PROGRESS · DONE)
+- 칸반 실시간 동기화 — REST 저장이 성공한 뒤에만 서버가 이벤트 발행
+- 팀 공동 편집 방 — STOMP 실시간 반영, 편집 중인 사람 표시, 버전 기록·복원
+- 끊긴 접속자 정리(연결 끊김·주기 청소·재시작 초기화), Flyway로 편집 세션 테이블 재설계
 - TanStack Query 낙관적 업데이트, Rich Text Editor, 다중 파일 업로드
 - Ollama 기반 AI 작성 도우미 연동
 
@@ -110,10 +114,11 @@
 
 > 마이크 소리를 실시간으로 분석해 낙상을 감지하고 보호자에게 바로 알리는 시스템
 
-- WebSocket 기반 실시간 오디오 스트리밍 서버 개발
-- 오디오 전처리 + CNN 낙상 분류 모델 개발 (낙상 여부·신뢰도·소리 유형)
-- 보호자 ↔ 피보호자 연결 코드 발급·검증, FCM 알림 전송
-- 사고 이력·위험도 저장·조회 API 개발
+- FastAPI WebSocket 기반 실시간 오디오 수신·추론 서버 개발
+- 오디오 전처리 + CNN 낙상 분류 모델 개발 — 평가용 fold에서 재현율 1.00 · F1 0.966
+- 보호자 ↔ 피보호자 연결 코드 발급·검증, 리코더 등록·관리 API
+- 낙상 수신 → 이력·알림 저장(푸시 실패와 분리), 이력·통계 API
+- AI 서버 → 백엔드 내부 API를 API Key로 분리, 단위 테스트 38개, 3개 저장소 CI
 
 **Stack** · Spring Boot 3.5 · Java 17 · PyTorch · FastAPI · PostgreSQL · Redis · Docker · FCM
 
