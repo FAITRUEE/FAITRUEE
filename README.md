@@ -232,16 +232,18 @@
 <summary><b>🎯 NowWhat</b> — 할 일 우선순위 자동 추천 서비스</summary>
 
 <table><tr>
-<td width="50%"><img src="assets/projects/nowwhat_main.jpg" alt="화면 구성"/><br/><sub>화면 구성</sub></td>
+<td width="50%"><img src="assets/projects/nowwhat_dashboard.jpg" alt="대시보드 — 점수순 할 일 목록"/><br/><sub>대시보드 — 점수순 할 일 목록</sub></td>
 <td width="50%"><img src="assets/projects/nowwhat_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
 > 마감·중요도·소요시간을 점수로 합산해 할 일을 자동 정렬하는 투두 서비스 (1인 풀스택)
 
 - 마감 임박도(지수 감쇠)·중요도·소요시간 가중합 스코어링 엔진
-- Ollama LLM으로 동점 후보 재정렬, 실패 시 규칙 기반 순위로 자동 폴백
-- 팀 확장 — LLM 업무 자동 그룹핑, 담당자 재배정, 실시간 공유 칸반
-- JWT 인증, MockMvc 통합 테스트 + 단위 테스트 50개
+- 점수가 비슷한 상위 5개만 로컬 LLM(Ollama)이 재정렬·이유 설명<br/>
+  LLM이 꺼져 있거나 실패하면 규칙 기반 순위로 자동 폴백
+- 팀 확장 — 공유 칸반, 담당자 재배정<br/>
+  LLM은 이미 있는 업무를 묶어 보여 주기만 하고, 업무 생성·담당자는 사람이 정함
+- JWT 인증, 테스트 91개(서버 MockMvc 통합·단위 51 · 화면 Vitest 40) — LLM 실패 경로까지 검사
 
 **Stack** · Spring Boot 4.1 · Java 21 · React 19 · TypeScript · Tailwind CSS · Ollama
 
