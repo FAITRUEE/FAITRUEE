@@ -51,7 +51,7 @@
 | 2026.09~10 | 📊&nbsp;돈독 | iM뱅크 아카데미 9기 | 5인 | Data&nbsp;Analysis&nbsp;·&nbsp;Dashboard |
 | 2026.10 | 💠&nbsp;One&nbsp;Action&nbsp;🏆 | SoftBank Hackathon 2026 | 4인 | CI/CD&nbsp;·&nbsp;Deployment |
 | 2026.10~11 | ☀️&nbsp;눈치 | iM뱅크 아카데미 9기 | 4인 | AI&nbsp;·&nbsp;Fullstack&nbsp;(팀장) |
-| 2026.12~ | 🐦‍⬛&nbsp;WhiteEye | iM뱅크 아카데미 9기 | 5인 | 진행&nbsp;중 |
+| 2026.12~ | 🐦‍⬛&nbsp;WhiteEye | iM뱅크 아카데미 9기 | 5인 | Backend&nbsp;·&nbsp;Ops&nbsp;·&nbsp;Frontend |
 
 <sub>▼ 프로젝트 이름을 누르면 상세 내용이 펼쳐집니다.</sub>
 
@@ -388,25 +388,35 @@
 </details>
 
 <details>
-<summary><b>🐦‍⬛ WhiteEye (백안)</b> — 시계열 그래프 딥러닝 기반 자금세탁 의심거래 탐지 · 심사 지원 AI (진행 중)</summary>
+<summary><b>🐦‍⬛ WhiteEye (백안)</b> — 딥러닝 기반 자금세탁 탐지 지원 서비스 · 과거 거래 재생 모니터링 (진행 중)</summary>
 
-<img src="assets/projects/we_main.png" alt="WhiteEye 배너"/>
+<table><tr>
+<td width="50%"><img src="assets/projects/we_review.png" alt="검토·보고 — 모의 의심거래 보고서와 검토 기준 ①~⑤"/><br/><sub>검토·보고 — 모의 의심거래 보고서 · 검토 기준 ①~⑤ (070 은행에서 볼 수 없는 기준은 「판단 불가」)</sub></td>
+<td width="50%"><img src="assets/projects/we_ops.png" alt="운영 상태 — SLO · 정합성 · Kafka lag · 장애 기록"/><br/><sub>운영 상태 — SLO · 정합성 · Kafka lag · 경보와 대응 · 장애 기록</sub></td>
+</tr></table>
 
-> 계좌 사이의 돈 흐름을 그래프로 보고, 시간에 따라 바뀌는 관계를 학습해 자금세탁 의심거래를 먼저 골라 주는 딥러닝 프로젝트<br/>
-> 5인 팀 · 2026.12.8 ~ 12.18 · 역할은 진행 중
+> 은행 한 곳(가상 070 은행)이 자기 거래만 볼 수 있을 때, 하루 위험도 상위 500건과 근거 · 모의 보고서로 자금세탁방지(AML) 담당자의 검토를 돕는 서비스<br/>
+> 5인 팀 · 2026.12.8 ~ 12.18 · 담당: 서비스 아키텍처, 백엔드 전부, 운영(Kafka · Prometheus · Grafana · SLO · runbook), 화면 6개 API 연결, CI/CD, 협업 환경<br/>
+> 탐지 모델(GINe + GAN · LightGBM)과 RAG 분석 의견은 팀원 몫 · 시연은 미리 계산한 점수로 과거 거래를 시간순 재생(실시간 탐지 아님)
 
-- **핵심 질문** — 같은 수의 거래를 검토할 때, 그래프 딥러닝은 그래프 통계를 넣은 머신러닝보다 더 많은 자금세탁 거래를 찾아낼 수 있을까?
-- 데이터 — IBM AMLworld HI-Small (합성 거래 약 508만 건, 자금세탁 라벨 약 0.1%), 시간순 분할로 미래 정보 누수 차단
-- 비교 실험 — 규칙 → LightGBM · MLP → **LightGBM + 그래프 통계** → GraphSAGE · GAT → Temporal GNN, 모두 같은 평가 코드로
-- 성과 지표는 정확도가 아니라 **PR-AUC · Recall@K** — 상위 K건 검토에서 몇 건을 잡았나
-- 산출물 — 재현 가능한 학습 코드 · 비교 실험 보고서 · 의심거래 심사 대시보드
+- **과거 거래 재생 파이프라인** — 재생 엔진 → Kafka → scorer · audit 두 소비 그룹, 최소 한 번 전달 + 거래 ID 중복 제거 + watermark로<br/>
+  소비자를 죽였다 살려도 그날 확정 목록이 같게
+- **결과가 맞는지 관측** — 누락 · 중복 · 미래 근거 · 마감 불일치 지표, SLO 3개 · burn rate 알림 · 알림마다 runbook 절, Grafana 운영 · 준법감시 대시보드
+- **장애 주입 시험** — scorer를 강제로 꺼서 **약 21초 만에 알림**, 재시작 뒤 11초에 회복, 정합성 지표 모두 0 유지 → 회고에서 관측값 없는 구간 오경보를 찾아 고침<br/>
+  (가짜 데이터 · 10분 속도 · 노트북 단일 노드)
+- **실제 합성 데이터에서 드러난 문제** — 24:00 마감 때 API가 40~80초 멈춤 → 계좌 조회 271만 번이 이벤트 루프 안에서 돌던 것을 찾아<br/>
+  **마감 계산 37.2초 → 4.3초** + 다른 스레드로 · 그 수정이 낳은 다음 날 거래 누출 **119건 → 0**(누출 지표도 같은 기준이라 0으로 나오던 것까지 고침)
+- **070 은행 시야 빌드** — 서빙 · 확정 목록 · 근거를 한 은행이 볼 수 있는 거래로만(070 밖 거래 0 / 49,726), 볼 수 없는 기준은 화면에 「판단 불가」로 표시
+- **공개 체험 모드** — 로그인 없는 시연 화면을 발표자 키 · 브라우저별 방문자 공간으로 나눠 청중은 재생을 못 바꾸고 각자 의견만 저장
+- **CI/CD** — PR마다 단위 테스트 + 진짜 Kafka로 하루 재생하는 통합 테스트, main은 GHCR 커밋 태그 이미지 발행 · 승인 배포 · 헬스체크 실패 시 이전 이미지 복구 스크립트<br/>
+  (클라우드 서버 배포는 하지 않음 — 시연은 로컬 Docker Compose를 Tailscale로 공개하고 화면은 Vercel)
 
-**Stack** · Python · PyTorch · PyTorch Geometric · LightGBM · Polars · FastAPI · Cytoscape.js
+**Stack** · Python · FastAPI · Kafka · Docker Compose · Prometheus · Grafana · Alertmanager · OpenTelemetry · Tempo · GitHub Actions · GHCR · React · TypeScript · Vercel
 
 [![Site](https://img.shields.io/badge/Site-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-4CAF50?style=flat-square&logo=githubpages&logoColor=white)](https://whiteeye-dl.github.io/)
-[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_AI)
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_BE)
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_FE)
+[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_AI)
 [![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL)
 
 </details>
