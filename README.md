@@ -29,38 +29,12 @@
 
 ## 🛠 Projects
 
-<div align="center">
-
-<a href="https://github.com/Crystal-SBHackathon2026"><img src="assets/cards/oneaction.webp" width="410" alt="One Action — 고장 난 배포를 30초 만에 스스로 멈추는 시스템. 커밋 하나로 서울 · 도쿄 · 부산에 동시 배포. 2026.10 · 4인 팀 · 배포 자동화 · 최우수상(1위)" /></a>
-<a href="https://github.com/WhiteEye-DL"><img src="assets/cards/whiteeye.webp" width="410" alt="WhiteEye — 서버를 멈추던 계산을 37.2초 → 4.3초로 단축. 은행의 자금세탁 검토를 돕는 서비스. 2026.12 · 5인 팀 · 서버 · 모니터링 · 화면" /></a>
-<a href="https://github.com/Town-Signal/TownSignalServer"><img src="assets/cards/townsignal.webp" width="410" alt="타운시그널 — 부풀려진 AI 점수를 걸러 내고 믿을 수 있는 모델만 적용. 예비 창업자에게 맞는 서울 동네 추천. 2026.09 ~ 12 · 5인 팀 · CTO · AI 모델 · 배포 · 장려상" /></a>
-<a href="https://github.com/Nunchi-ML"><img src="assets/cards/nunchi.webp" width="410" alt="눈치 — 잘못 울리던 눈부심 경고를 절반 이하로 감소. 눈부신 구간을 미리 알려 주는 주행 안내. 2026.10 ~ 11 · 4인 팀 · 팀장 · AI 모델 · 배포" /></a>
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/Don-Ddok/Don-Ddok_Dashboard"><img src="assets/cards/donddok.webp" width="410" alt="돈독 — 확인되지 않은 결과를 단정하지 않은 은행 데이터 분석. 2026.09 ~ 10 · 5인 팀 · 분석 · 대시보드" /></a>
-<a href="https://github.com/notice-catch/NoticeCatchBE"><img src="assets/cards/noticecatch.webp" width="410" alt="공지캐치 — 한 건이 실패해도 나머지 요약은 지켜 내는 공지 알림 앱. 2026.06 ~ 08 · 8인 팀 · 서버" /></a>
-<a href="https://github.com/FAITRUEE/NowWhat_was"><img src="assets/cards/nowwhat.webp" width="410" alt="NowWhat — AI가 꺼져도 멈추지 않는 할 일 추천. 2026.07 · 1인 개발" /></a>
-<a href="https://github.com/OnjeomAI/OnjeomAI"><img src="assets/cards/onjeom.webp" width="410" alt="온점 — AI가 답을 못 해도 멈추지 않는 주관식 채점. 2026.03 ~ 06 · 5인 팀 · 팀장 · AI 모델" /></a>
-<a href="https://github.com/JinroOn/JOFE"><img src="assets/cards/jinroon.webp" width="410" alt="진로온 — 진단부터 결과까지, 프론트 코드의 약 78%를 작성. 2026.03 ~ 12 · 6인 팀 · 프론트엔드" /></a>
-<a href="https://github.com/BlaybusHackathon/BlaybusBE"><img src="assets/cards/seolstudy.webp" width="410" alt="설스터디 — 10일 만에 만든 멘토 · 멘티 학습 관리 서비스. 2026.02 · 7인 팀 · 백엔드 · 베스트 팀워크상" /></a>
-<a href="https://github.com/AudioFallCare/AudioFallCare_was"><img src="assets/cards/audiofallcare.webp" width="410" alt="낙상 지킴이 — 소리로 낙상을 감지해 보호자에게 알리는 서비스. 2026.01 ~ 02 · 5인 팀 · 팀장 · AI 서버 · 백엔드" /></a>
-<a href="https://github.com/FAITRUEE/board_was"><img src="assets/cards/board.webp" width="410" alt="협업 게시판 — 권한 없는 변경을 막은 실시간 협업 도구. 2026.01 ~ 02 · 1인 개발 · 범일정보 인턴" /></a>
-<a href="https://github.com/vibe-coding-research/vibe-coding-improvement"><img src="assets/cards/lineage.webp" width="410" alt="이 코드, 어디서 왔니? — AI가 짠 코드의 출처를 남기는 방법 설계. 2026.01 ~ 03 · 2인 팀 · 공동 기획 · 데모" /></a>
-<a href="https://github.com/Let-s-Study-Now/Let-s-Study-Now_web"><img src="assets/cards/letsstudynow.webp" width="410" alt="Let&#x27;s Study Now — 함께 공부할 사람을 바로 찾는 실시간 스터디룸. 2025.09 ~ 12 · 6인 팀 · 팀장 · 프론트엔드" /></a>
-
-</div>
+<sub>카드를 누르면 자세한 설명이 펼쳐집니다.</sub>
 
 <details>
-<summary><b>프로젝트별 자세한 설명 펼치기</b></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/oneaction.webp" /><img src="assets/cards/w_oneaction.webp" width="94%" align="middle" alt="One Action — 고장 난 배포를 30초 만에 스스로 멈추는 시스템. 커밋 하나로 서울 · 도쿄 · 부산에 동시 배포. 2026.10 · 4인 팀 · 배포 자동화 · 최우수상(1위)" /></picture></summary>
+
 <br/>
-
-### 대표 프로젝트
-
-<details>
-<summary><b>💠 One Action</b> — 고장 난 배포를 30초 만에 스스로 멈추는 시스템 🏆</summary>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/oa_main.jpg" alt="세 환경 동시 배포 현황"/><br/><sub>세 환경 동시 배포 현황</sub></td>
@@ -81,10 +55,14 @@
 [![Infra](https://img.shields.io/badge/GitHub-Infra-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026/oneaction-infra)
 [![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>🐦‍⬛ WhiteEye</b> — 서버를 멈추던 계산을 37.2초 → 4.3초로 단축</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/whiteeye.webp" /><img src="assets/cards/w_whiteeye.webp" width="94%" align="middle" alt="WhiteEye — 서버를 멈추던 계산을 37.2초 → 4.3초로 단축. 은행의 자금세탁 검토를 돕는 서비스. 2026.12 · 5인 팀 · 서버 · 모니터링 · 화면" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/we_review.png" alt="검토·보고 — 모의 의심거래 보고서와 검토 기준 ①~⑤"/><br/><sub>검토·보고 — 모의 의심거래 보고서 · 검토 기준 ①~⑤ (은행에서 볼 수 없는 기준은 「판단 불가」, 070 은행 시야 화면)</sub></td>
@@ -107,10 +85,14 @@
 [![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_AI)
 [![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>🏙️ 타운시그널</b> — 부풀려진 AI 점수를 걸러 내고 믿을 수 있는 모델만 적용 🏆</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/townsignal.webp" /><img src="assets/cards/w_townsignal.webp" width="94%" align="middle" alt="타운시그널 — 부풀려진 AI 점수를 걸러 내고 믿을 수 있는 모델만 적용. 예비 창업자에게 맞는 서울 동네 추천. 2026.09 ~ 12 · 5인 팀 · CTO · AI 모델 · 배포 · 장려상" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/ts_main.jpg" alt="대시보드 — 조건으로 입지 추천"/><br/><sub>대시보드 — 조건으로 입지 추천</sub></td>
@@ -132,10 +114,14 @@
 [![Server](https://img.shields.io/badge/GitHub-Server-30363d?style=flat-square&logo=github)](https://github.com/Town-Signal/TownSignalServer)
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/Town-Signal/TownSignalFE)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>☀️ 눈치</b> — 잘못 울리던 눈부심 경고를 절반 이하로 감소</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/nunchi.webp" /><img src="assets/cards/w_nunchi.webp" width="94%" align="middle" alt="눈치 — 잘못 울리던 눈부심 경고를 절반 이하로 감소. 눈부신 구간을 미리 알려 주는 주행 안내. 2026.10 ~ 11 · 4인 팀 · 팀장 · AI 모델 · 배포" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/nunchi_main.gif" alt="눈치 드라이브 시연 — 정면 눈부심 판정 · 감속 안내"/><br/><sub>눈치 드라이브 시연 — 정면 눈부심 판정 · 감속 안내</sub></td>
@@ -157,12 +143,14 @@
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/Nunchi-ML/Nunchi-ML_BE)
 [![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/Nunchi-ML)
 
+<br/>
+
 </details>
 
-### 그 밖의 프로젝트
-
 <details>
-<summary><b>📊 돈독</b> — 확인되지 않은 결과를 단정하지 않은 은행 데이터 분석</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/donddok.webp" /><img src="assets/cards/w_donddok.webp" width="94%" align="middle" alt="돈독 — 확인되지 않은 결과를 단정하지 않은 은행 데이터 분석. 2026.09 ~ 10 · 5인 팀 · 분석 · 대시보드" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/dd_main.jpg" alt="대시보드 — 업종별 현황"/><br/><sub>대시보드 — 업종별 현황</sub></td>
@@ -182,10 +170,14 @@
 [![Data](https://img.shields.io/badge/GitHub-Data-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Data)
 [![Docs](https://img.shields.io/badge/GitHub-Docs-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Docs)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>🔔 공지캐치</b> — 한 건이 실패해도 나머지 요약은 지켜 내는 공지 알림 앱</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/noticecatch.webp" /><img src="assets/cards/w_noticecatch.webp" width="94%" align="middle" alt="공지캐치 — 한 건이 실패해도 나머지 요약은 지켜 내는 공지 알림 앱. 2026.06 ~ 08 · 8인 팀 · 서버" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/nc_main.jpg" alt="UMC 데모데이 부스"/><br/><sub>UMC 데모데이 부스</sub></td>
@@ -203,10 +195,14 @@
 
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/notice-catch/NoticeCatchBE)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>🎯 NowWhat</b> — AI가 꺼져도 멈추지 않는 할 일 추천</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/nowwhat.webp" /><img src="assets/cards/w_nowwhat.webp" width="94%" align="middle" alt="NowWhat — AI가 꺼져도 멈추지 않는 할 일 추천. 2026.07 · 1인 개발" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/nowwhat_dashboard.jpg" alt="대시보드 — 점수순 할 일 목록"/><br/><sub>대시보드 — 점수순 할 일 목록</sub></td>
@@ -224,10 +220,14 @@
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/NowWhat_web)
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/NowWhat_was)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>📖 온점</b> — AI가 답을 못 해도 멈추지 않는 주관식 채점</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/onjeom.webp" /><img src="assets/cards/w_onjeom.webp" width="94%" align="middle" alt="온점 — AI가 답을 못 해도 멈추지 않는 주관식 채점. 2026.03 ~ 06 · 5인 팀 · 팀장 · AI 모델" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/onjeom_main.jpg" alt="오늘의 학습 — 지문 문제 풀이"/><br/><sub>오늘의 학습 — 지문 문제 풀이</sub></td>
@@ -247,10 +247,14 @@
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomBE)
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomFE)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>🧭 진로온</b> — 진단부터 결과까지, 프론트 코드의 약 78%를 작성</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/jinroon.webp" /><img src="assets/cards/w_jinroon.webp" width="94%" align="middle" alt="진로온 — 진단부터 결과까지, 프론트 코드의 약 78%를 작성. 2026.03 ~ 12 · 6인 팀 · 프론트엔드" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/jinro_result.jpg" alt="탐색형 진단 결과 화면"/><br/><sub>탐색형 진단 결과 화면 (시연용 샘플 데이터)</sub></td>
@@ -268,10 +272,14 @@
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/JinroOn/JOFE)
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/JinroOn/JOBE)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>🎓 설스터디</b> — 10일 만에 만든 멘토 · 멘티 학습 관리 서비스 🏆</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/seolstudy.webp" /><img src="assets/cards/w_seolstudy.webp" width="94%" align="middle" alt="설스터디 — 10일 만에 만든 멘토 · 멘티 학습 관리 서비스. 2026.02 · 7인 팀 · 백엔드 · 베스트 팀워크상" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/seol_main.jpg" alt="멘티 — 타이머 · 과제 제출"/><br/><sub>멘티 — 타이머 · 과제 제출</sub></td>
@@ -290,10 +298,14 @@
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/BlaybusHackathon/BlaybusBE)
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/BlaybusHackathon/BlaybusFE)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>🛡️ 낙상 지킴이 (AudioFallCare)</b> — 소리로 낙상을 감지해 보호자에게 알리는 서비스</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/audiofallcare.webp" /><img src="assets/cards/w_audiofallcare.webp" width="94%" align="middle" alt="낙상 지킴이 — 소리로 낙상을 감지해 보호자에게 알리는 서비스. 2026.01 ~ 02 · 5인 팀 · 팀장 · AI 서버 · 백엔드" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/afc_main.jpg" alt="보호자 앱 — 소리 감지 기록"/><br/><sub>보호자 앱 — 소리 감지 기록</sub></td>
@@ -313,10 +325,14 @@
 [![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_ai)
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_web)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>📋 협업 게시판</b> — 권한 없는 변경을 막은 실시간 협업 도구</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/board.webp" /><img src="assets/cards/w_board.webp" width="94%" align="middle" alt="협업 게시판 — 권한 없는 변경을 막은 실시간 협업 도구. 2026.01 ~ 02 · 1인 개발 · 범일정보 인턴" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/board_main.gif" alt="게시판 동작 시연"/><br/><sub>게시판 동작 시연</sub></td>
@@ -334,10 +350,14 @@
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/board_web)
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/board_was)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>💡 이 코드, 어디서 왔니?</b> — AI가 짠 코드의 출처를 남기는 방법 설계</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/lineage.webp" /><img src="assets/cards/w_lineage.webp" width="94%" align="middle" alt="이 코드, 어디서 왔니? — AI가 짠 코드의 출처를 남기는 방법 설계. 2026.01 ~ 03 · 2인 팀 · 공동 기획 · 데모" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/gca_lineage.png" alt="계보 그래프 데모"/><br/><sub>계보 그래프 데모</sub></td>
@@ -355,10 +375,14 @@
 [![Demo](https://img.shields.io/badge/Demo-GitHub_Pages-16283C?style=flat-square&logo=github)](https://vibe-coding-research.github.io/vibe-coding-improvement/)
 [![Docs](https://img.shields.io/badge/GitHub-Docs-30363d?style=flat-square&logo=github)](https://github.com/vibe-coding-research/vibe-coding-improvement)
 
+<br/>
+
 </details>
 
 <details>
-<summary><b>📚 Let's Study Now</b> — 함께 공부할 사람을 바로 찾는 실시간 스터디룸</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/cards/letsstudynow.webp" /><img src="assets/cards/w_letsstudynow.webp" width="94%" align="middle" alt="Let&#x27;s Study Now — 함께 공부할 사람을 바로 찾는 실시간 스터디룸. 2025.09 ~ 12 · 6인 팀 · 팀장 · 프론트엔드" /></picture></summary>
+
+<br/>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/lsn_main.jpg" alt="오픈 스터디 — 바로 참여할 방 찾기"/><br/><sub>오픈 스터디 — 바로 참여할 방 찾기</sub></td>
@@ -376,7 +400,7 @@
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/Let-s-Study-Now/Let-s-Study-Now_web)
 [![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/Let-s-Study-Now/Let-s-Study-Now_was)
 
-</details>
+<br/>
 
 </details>
 
