@@ -36,264 +36,74 @@
 
 ## 🛠 Projects
 
-| 기간 | 프로젝트 | 소속 | 인원 | 역할 |
-|---|---|---|:---:|---|
-| 2025.09~12 | 📚&nbsp;Let's&nbsp;Study&nbsp;Now | 영남대 소프트웨어공학 | 6인 | Frontend&nbsp;(팀장) |
-| 2026.01~09 | 📋&nbsp;통합&nbsp;협업&nbsp;게시판 | 범일정보 현장실습<br/>→ 개인 확장 | 1인 | Fullstack |
-| 2026.01~02 | 🛡️&nbsp;낙상&nbsp;지킴이 | 범일정보 현장실습 | 5인 | Backend&nbsp;·&nbsp;AI&nbsp;(팀장) |
-| 2026.01~03 | 💡&nbsp;AI&nbsp;코드&nbsp;계보&nbsp;추적 | 바이브코딩 AI 공모전 | 2인 | 기획&nbsp;·&nbsp;데모 |
-| 2026.02 | 🎓&nbsp;설스터디&nbsp;🏆 | 블레이버스 해커톤 | 7인 | Backend |
-| 2026.03~12 | 🧭&nbsp;진로온 | 영남대 캡스톤 | 6인 | Frontend&nbsp;Lead |
-| 2026.03~06 | 📖&nbsp;온점 | 영남대 인공지능 | 5인 | AI&nbsp;·&nbsp;Backend&nbsp;(팀장) |
-| 2026.06~07 | 🎯&nbsp;NowWhat | 영남대 AI 부트캠프 | 1인 | Fullstack |
-| 2026.07~08 | 🔔&nbsp;공지캐치 | UMC 10기 | 8인 | Backend |
-| 2026.09~12 | 🏙️&nbsp;타운시그널&nbsp;🏆 | 영남대 AI서비스프로젝트 | 5인 | CTO&nbsp;·&nbsp;AI&nbsp;·&nbsp;배포 |
-| 2026.09~10 | 📊&nbsp;돈독 | iM뱅크 아카데미 9기 | 5인 | Data&nbsp;Analysis&nbsp;·&nbsp;Dashboard |
-| 2026.10 | 💠&nbsp;One&nbsp;Action&nbsp;🏆 | SoftBank Hackathon 2026 | 4인 | CI/CD&nbsp;·&nbsp;Deployment |
-| 2026.10~11 | ☀️&nbsp;눈치 | iM뱅크 아카데미 9기 | 4인 | AI&nbsp;·&nbsp;Fullstack&nbsp;(팀장) |
-| 2026.12 | 🐦‍⬛&nbsp;WhiteEye | iM뱅크 아카데미 9기 | 5인 | Backend&nbsp;·&nbsp;Ops&nbsp;·&nbsp;Frontend |
-
 <sub>▼ 프로젝트 이름을 누르면 상세 내용이 펼쳐집니다.</sub>
 
+### 대표 프로젝트
+
 <details>
-<summary><b>📚 Let's Study Now</b> — 실시간 스터디 그룹 매칭 서비스</summary>
+<summary><b>💠 One Action</b> — 고장 난 배포를 30초 만에 스스로 멈추는 시스템 🏆</summary>
 
 <table><tr>
-<td width="50%"><img src="assets/projects/lsn_main.jpg" alt="오픈 스터디 — 바로 참여할 방 찾기"/><br/><sub>오픈 스터디 — 바로 참여할 방 찾기</sub></td>
-<td width="50%"><img src="assets/projects/lsn_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+<td width="50%"><img src="assets/projects/oa_main.jpg" alt="세 환경 동시 배포 현황"/><br/><sub>세 환경 동시 배포 현황</sub></td>
+<td width="50%"><img src="assets/projects/oa_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
-> 즉석으로 스터디 그룹을 매칭해 주는 웹 서비스
+> 커밋 하나로 서울 · 도쿄 · 부산 세 곳에 동시에 배포하는 시스템<br/>
+> <sub>2026.10 · 4인 팀 · 배포 자동화 담당 · SoftBank Hackathon 2026 **최우수상(1위)**</sub>
 
-- 회원가입·로그인·프로필 관리 UI 개발
-- 오픈 스터디·그룹 스터디·URL 공유 매칭 흐름 구현
-- 스터디룸 — 공부/휴식 상태 표시, 자동 전환 타이머, 상태 메시지
-- 체크리스트 CRUD·순서 변경, 디데이, 스터디 기록·달성률 조회
+- 서버가 응답하는지만 검사하면, 일부 요청만 실패하는 고장을 놓칠 수 있었습니다. 그래서 <b>실제로 실패하는 요청의 비율</b>로 새 버전을 판정하게 했습니다.
+- 요청의 30%가 실패하는 버전을 일부러 배포하자, 응답 검사는 모두 통과했지만 <b>배포는 30초 만에 멈추고 이전 버전이 유지됐습니다.</b>
+- 느린 구간을 하나씩 재서 줄여, 배포 시간을 <b>3분 51초 → 2분 14초</b>로 단축했습니다(서울 기준).
 
-**Stack** · React 18 · TypeScript · Spring Boot 3.2 · WebSocket/STOMP · Azure MySQL · AWS S3
+**Stack** · GitHub Actions · Argo CD · Argo Rollouts · Kubernetes (EKS · GKE · k3s) · Prometheus · Grafana · Docker · GHCR · Trivy · AWS · GCP
 
-[![Demo](https://img.shields.io/badge/Demo-live-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://let-s-study-now-web.vercel.app)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/Let-s-Study-Now/Let-s-Study-Now_web)
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/Let-s-Study-Now/Let-s-Study-Now_was)
+[![App](https://img.shields.io/badge/GitHub-App-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026/sample-app)
+[![GitOps](https://img.shields.io/badge/GitHub-GitOps-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026/gitops)
+[![Infra](https://img.shields.io/badge/GitHub-Infra-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026/oneaction-infra)
+[![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026)
 
 </details>
 
 <details>
-<summary><b>📋 통합 협업 게시판</b> — 게시판 · 칸반 · AI 작성 도우미 협업 툴</summary>
+<summary><b>🐦‍⬛ WhiteEye</b> — 서버를 멈추던 계산을 37.2초 → 4.3초로 단축</summary>
 
 <table><tr>
-<td width="50%"><img src="assets/projects/board_main.gif" alt="게시판 동작 시연"/><br/><sub>게시판 동작 시연</sub></td>
-<td width="50%"><img src="assets/projects/board_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+<td width="50%"><img src="assets/projects/we_review.png" alt="검토·보고 — 모의 의심거래 보고서와 검토 기준 ①~⑤"/><br/><sub>검토·보고 — 모의 의심거래 보고서 · 검토 기준 ①~⑤ (은행에서 볼 수 없는 기준은 「판단 불가」, 070 은행 시야 화면)</sub></td>
+<td width="50%"><img src="assets/projects/we_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
-> 게시판, 칸반 보드, 팀 공동 편집, AI 작성 도우미를 하나로 합친 협업 툴 (1인 풀스택)<br/>
-> 현장실습 과제(CRUD 게시판)로 시작해 실습 뒤 실시간 기능까지 혼자 확장
+> 은행의 하루 거래에서 먼저 검토할 500건을 골라 주는 자금세탁 검토 지원 서비스<br/>
+> <sub>2026.12 · 5인 팀 · 서버 · 모니터링 · 화면 담당 (탐지 모델과 AI 분석 의견은 팀원)</sub>
 
-- Spring Boot REST API 설계·구현, JWT 인증/인가
-- `@dnd-kit` 드래그 앤 드롭 칸반 보드 (TODO · IN_PROGRESS · DONE)
-- 칸반 실시간 동기화 — REST 저장이 성공한 뒤에만 서버가 이벤트 발행
-- 팀 공동 편집 방 — STOMP 실시간 반영, 편집 중인 사람 표시, 버전 기록·복원
-- 끊긴 접속자 정리(연결 끊김·주기 청소·재시작 초기화), Flyway로 편집 세션 테이블 재설계
-- TanStack Query 낙관적 업데이트, Rich Text Editor, 다중 파일 업로드
-- Ollama 기반 AI 작성 도우미 연동
+- 하루를 마감하는 자정마다 서버가 40~80초씩 멈췄습니다. 계산을 구간별로 재서 계좌를 271만 번 조회하던 곳을 찾아, <b>37.2초 → 4.3초</b>로 줄였습니다.
+- 고친 뒤 결과를 다시 확인하다, 500건 중 119건에 다음 날 거래가 섞인 것을 찾아 <b>0건으로</b> 바로잡았습니다.
+- 처리 서버를 일부러 멈춰 <b>21초 만에 알림</b>이 오는 것을 확인했습니다. 밀린 8,514건도 다시 켠 뒤 약 10초 만에 처리했고, 확정한 500건은 순서까지 같았습니다.
+- 합성 거래 데이터로 시험했고, 클라우드가 아닌 로컬 서버에서 시연했습니다.
 
-**Stack** · Spring Boot 3.2 · Java 17 · React 18 · TypeScript · MySQL · WebSocket/STOMP · Flyway · Ollama
+**Stack** · Python · FastAPI · Kafka · Docker Compose · Prometheus · Grafana · Alertmanager · OpenTelemetry · Tempo · GitHub Actions · GHCR · React · TypeScript · Vercel
 
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/board_web)
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/board_was)
+[![Site](https://img.shields.io/badge/Site-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-4CAF50?style=flat-square&logo=githubpages&logoColor=white)](https://whiteeye-dl.github.io/)
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_BE)
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_FE)
+[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_AI)
+[![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL)
 
 </details>
 
 <details>
-<summary><b>🛡️ 낙상 지킴이 (AudioFallCare)</b> — 소리 기반 AI 낙상 감지 시스템</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/afc_main.jpg" alt="보호자 앱 — 소리 감지 기록"/><br/><sub>보호자 앱 — 소리 감지 기록</sub></td>
-<td width="50%"><img src="assets/projects/afc_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 마이크 소리를 실시간으로 분석해 낙상을 감지하고 보호자에게 바로 알리는 시스템
-
-- FastAPI WebSocket 기반 실시간 오디오 수신·추론 서버 개발
-- 오디오 전처리 + CNN 낙상 분류 모델 개발 — 평가용 fold에서 재현율 1.00 · F1 0.966
-- 보호자 ↔ 피보호자 연결 코드 발급·검증, 리코더 등록·관리 API
-- 낙상 수신 → 이력·알림 저장(푸시 실패와 분리), 이력·통계 API
-- AI 서버 → 백엔드 내부 API를 API Key로 분리, 단위 테스트 38개, 3개 저장소 CI
-
-**Stack** · Spring Boot 3.5 · Java 17 · PyTorch · FastAPI · PostgreSQL · Redis · Docker · FCM
-
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_was)
-[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_ai)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_web)
-
-</details>
-
-<details>
-<summary><b>💡 AI 코드 계보 추적 시스템</b> — AI 생성 코드 신뢰 추적 아이디어</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/gca_lineage.png" alt="계보 그래프 데모"/><br/><sub>계보 그래프 데모</sub></td>
-<td width="50%"><img src="assets/projects/gca_experiments.png" alt="GCA 서명 실험 — 위변조를 잡아 RISKY 판정"/><br/><sub>서명 시뮬레이터 — 위변조 탐지 실험</sub></td>
-</tr></table>
-
-> 바이브 코딩에서 AI가 만든 코드의 출처·맥락·신뢰도를 추적하는 시스템 제안
-
-- 생성 맥락 서명(GCA), 세션 단위 계보 추적, 위험 전파 경로 분석 설계
-- DAG 기반 계보 그래프 시각화 데모 (신뢰 등급별 색상)
-- GCA 서명 시뮬레이터(SHA-256 / HMAC), 신뢰 점수 계산기 제작
-- 서명 시뮬레이터에 실험 4종 — 주석만 수정 · 로직 변경 · 기록 위변조 · 검토자 추가를 버튼으로 확인
-- 기획 문서 5편 작성 (문제 정의 → 원인 분석 → 개선안 → 시나리오 → 확장)
-
-**Stack** · HTML · JavaScript
-
-[![Demo](https://img.shields.io/badge/Demo-GitHub_Pages-16283C?style=flat-square&logo=github)](https://vibe-coding-research.github.io/vibe-coding-improvement/)
-[![Docs](https://img.shields.io/badge/GitHub-Docs-30363d?style=flat-square&logo=github)](https://github.com/vibe-coding-research/vibe-coding-improvement)
-
-</details>
-
-<details>
-<summary><b>🎓 설스터디 (SeolStudy)</b> — 멘토·멘티 학습 관리 플랫폼 🏆</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/seol_main.jpg" alt="멘티 — 타이머 · 과제 제출"/><br/><sub>멘티 — 타이머 · 과제 제출</sub></td>
-<td width="50%"><img src="assets/projects/seol_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 멘토가 멘티의 학습 플래너를 관리하고 피드백을 주는 플랫폼<br/>
-> 10일간 백엔드 2인이 14개 도메인, 60개 이상 API 개발<br/>
-> 2026 블레이버스 MVP 개발 해커톤 · **베스트 팀워크상**
-
-- 플래너·과제(타이머)·과제 제출·피드백·댓글 REST API (백엔드 2인 중 담당 도메인)
-- 이미지 좌표 기반 피드백 설계 (비율 좌표로 해상도 무관)
-- FCM 푸시 알림 — 과제 · 제출 · 피드백 · 댓글 이벤트별, 알림 클릭 시 해당 화면으로 이동
-- 엔드포인트별 권한 설정, 과목별 공부 시간 집계
-
-**Stack** · Spring Boot 4.0 · Java 21 · AWS · Docker · GitHub Actions · FCM · Swagger
-
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/BlaybusHackathon/BlaybusBE)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/BlaybusHackathon/BlaybusFE)
-
-</details>
-
-<details>
-<summary><b>🧭 진로온 (JinroOn)</b> — 데이터로 전공 탐색의 근거를 만드는 웹 플랫폼</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/jinro_result.jpg" alt="탐색형 진단 결과 화면"/><br/><sub>탐색형 진단 결과 화면 (시연용 샘플 데이터)</sub></td>
-<td width="50%"><img src="assets/projects/jinro_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 능력을 판정하지 않고, 관심·활동·학습 응답을 근거로 먼저 탐색해볼 전공을 제안하는 플랫폼<br/>
-> 추천은 서버의 규칙으로 계산하고, AI는 그 결과를 근거 자료로 설명만 합니다
-
-- 1학기 프론트엔드 메인(1학기 코드의 약 78%) — 인증·전공진단·역량평가·AI 상담·결과 대시보드 등 10개 도메인 화면
-- 2학기 탐색형 진단 재설계 — 안내·질문·결과·후보 비교·탐색 활동·AI 상담·12주 계획·공유·관리자 카탈로그 화면을 처음 구현(관련 파일 42개 중 40개)<br/>
-  백엔드 완성 전엔 mock 어댑터로 화면을 먼저 만들고, 이후 실제 API 계약에 연결 (2026-11-22 릴리스)
-- 페이지별 컴포넌트 구조(`pages/페이지명/components/`)와 Axios 기반 API 레이어 설계
-- 진단 세션 삭제·공유 링크 권한 등 일부 백엔드 API 직접 구현
-- Vercel 프로덕션/스테이징 배포 구성
-
-**Stack** · React 19 · TypeScript · Vite · Zustand · Vercel
-
-[![Demo](https://img.shields.io/badge/Demo-live-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://jinro-on.vercel.app)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/JinroOn/JOFE)
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/JinroOn/JOBE)
-
-</details>
-
-<details>
-<summary><b>📖 온점 (Onjeom)</b> — AI 기반 문해력 향상 학습 플랫폼</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/onjeom_main.jpg" alt="오늘의 학습 — 지문 문제 풀이"/><br/><sub>오늘의 학습 — 지문 문제 풀이</sub></td>
-<td width="50%"><img src="assets/projects/onjeom_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 국어 지문으로 문제를 풀고, AI 튜터가 어휘력·독해력을 진단해 맞춤 학습을 제공<br/>
-> PR 60건 이상 기여
-
-- Qwen2.5-3B + QLoRA(4bit) 파인튜닝으로 국어 지문형 QA 모델 학습 → Hugging Face 배포<br/>
-  FastAPI 국어 QA API(채점·튜터·커리큘럼·문제 생성) 구현
-- RAG(ChromaDB) AI 튜터, IRT 기반 진단 → 28일 맞춤 커리큘럼 자동 생성
-- 키워드 가중치 + LLM 보정 2단계 채점 — 독해 유형별로 키워드 비중을 달리함(사실적 60% ~ 비판적 20%)<br/>
-  LLM 응답을 못 읽으면 키워드 점수로 대신하고, 피드백은 점수 구간별 고정 문구
-- 백엔드 ↔ AI 서버 연동(진단·채점·커리큘럼), 문제 자동 생성 API
-
-**Stack** · FastAPI · Qwen2.5 · QLoRA · ChromaDB · kiwipiepy · Spring Boot
-
-[![Demo](https://img.shields.io/badge/Demo-live-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://onjeom.vercel.app)
-[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomAI)
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomBE)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomFE)
-
-</details>
-
-<details>
-<summary><b>🎯 NowWhat</b> — 할 일 우선순위 자동 추천 서비스</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/nowwhat_dashboard.jpg" alt="대시보드 — 점수순 할 일 목록"/><br/><sub>대시보드 — 점수순 할 일 목록</sub></td>
-<td width="50%"><img src="assets/projects/nowwhat_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 마감·중요도·소요시간을 점수로 합산해 할 일을 자동 정렬하는 투두 서비스 (1인 풀스택)
-
-- 마감 임박도(지수 감쇠)·중요도·소요시간 가중합 스코어링 엔진
-- 점수가 비슷한 상위 5개만 로컬 LLM(Ollama)이 재정렬·이유 설명<br/>
-  LLM이 꺼져 있거나 실패하면 규칙 기반 순위로 자동 폴백
-- 팀 확장 — 공유 칸반, 담당자 재배정<br/>
-  LLM은 이미 있는 업무를 묶어 보여 주기만 하고, 업무 생성·담당자는 사람이 정함
-- JWT 인증, 테스트 91개(서버 MockMvc 통합·단위 51 · 화면 Vitest 40) — LLM 실패 경로까지 검사
-
-**Stack** · Spring Boot 4.1 · Java 21 · React 19 · TypeScript · Tailwind CSS · Ollama
-
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/NowWhat_web)
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/NowWhat_was)
-
-</details>
-
-<details>
-<summary><b>🔔 공지캐치 (Notice-Catch)</b> — 대학생 맞춤 통합 공지 알리미 앱</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/nc_main.jpg" alt="UMC 데모데이 부스"/><br/><sub>UMC 데모데이 부스</sub></td>
-<td width="50%"><img src="assets/projects/nc_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 대학 공지를 모아 맞춤 피드와 알림을 주는 안드로이드 앱의 백엔드<br/>
-> PR 40건 이상 기여
-
-- 마이페이지·알림 설정·관심 키워드·스펙 로그 API 설계·구현
-- FCM 푸시 파이프라인 — 키워드/카테고리 매칭 알림, 마감 D-3 스케줄러, 발송 배치를 트랜잭션과 분리
-- AI 요약 배치 — 한 건의 저장 실패가 이미 성공한 요약까지 되돌리던 문제를 건별 트랜잭션(REQUIRES_NEW)으로 해결<br/>
-  운영 중 500 에러 등 버그 수정
-- 단위 테스트 125개 중 119개 작성(DB·Redis 없이 CI에서 동작)<br/>
-  API 명세서를 실제 구현 기준으로 정비, 배포 스크립트·Swagger 프록시 버그 수정
-
-**Stack** · Spring Boot 4.1 · Java 21 · Redis · FCM · Docker · GitHub Actions
-
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/notice-catch/NoticeCatchBE)
-
-</details>
-
-<details>
-<summary><b>🏙️ 타운시그널 (TownSignal)</b> — 청년 예비창업자 창업 입지 역산 추천 서비스 🏆</summary>
+<summary><b>🏙️ 타운시그널</b> — 부풀려진 AI 점수를 걸러 내고 믿을 수 있는 모델만 적용 🏆</summary>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/ts_main.jpg" alt="대시보드 — 조건으로 입지 추천"/><br/><sub>대시보드 — 조건으로 입지 추천</sub></td>
 <td width="50%"><img src="assets/projects/ts_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
-> 조건을 입력하면 받을 수 있는 창업 지원금을 예산으로 환산하고, 그 예산으로 유리한 서울 행정동을 거꾸로 추천
+> 매출과 폐업을 예측해 예비 창업자에게 맞는 서울 동네를 추천하는 서비스<br/>
+> <sub>2026.09 ~ 12 · 5인 팀 · CTO · AI 모델 · 배포 담당 · 2026 Y.A.B 해커톤 **장려상**</sub>
 
-- Spring 뼈대를 FastAPI 구조(api · batch · common)로 교체하고 배포 파이프라인 직접 구축
-- CI 통과 커밋만 ECR → EC2 자동 배포(31회 중 29회 성공), 헬스체크 실패 시 직전 버전으로 자동 롤백<br/>
-  첫 배포의 SSH 타임아웃을 계기로 배포 중에만 러너 IP 개방 · 최소 권한 IAM
-- 배치가 예측 결과(425개 동 × 100개 업종)를 미리 계산하고 요청 시엔 조회만 하는 구조 설계
-- 매출 예측(XGBoost 분위수 회귀) — R² 0.94, 지난 분기 값 그대로보다 오차 13%↓
-- 영업 유지 예측(XGBoost 생존분석) — C-index 0.67, 1년 영업 유지 확률이 실제와 약 3%p 차이(84% vs 87%)
-- 과거 시점을 재현한 백테스트로 추천 점수 비율(매출 60 · 영업 유지 30 · 성장세 10) 결정
-- 2026 Y.A.B 해커톤(11/29, 영남대) **장려상** · 팀 홈즈시그널 — 시연 조건에서 지원금을 더하면 갈 수 있는 구 13 → 24곳, 추천 1~3위가 모두 지원금으로 후보에 들어옴
+- 폐업 예측 점수가 크게 오른 실험 두 개를 의심해, 금방 닫는 팝업 점포 등으로 <b>부풀려진 점수</b>임을 찾고 모두 버렸습니다.
+- 다시 학습한 모델도 기준 0.65에 못 미친 0.643이라 보류했고, <b>0.666으로 기준을 넘긴 뒤에야</b> 서비스에 적용했습니다.
+- 테스트를 통과한 커밋만 자동으로 배포하고, 새 버전이 응답하지 않으면 <b>직전 버전으로 되돌리게</b> 했습니다.
 
 **Stack** · Python · FastAPI · XGBoost · PostgreSQL · React · Docker · GitHub Actions · AWS (ECR · EC2)
 
@@ -306,78 +116,19 @@
 </details>
 
 <details>
-<summary><b>📊 돈독 (Don-Ddok)</b> — 수출 경기 충격의 법인 여신 전이 분석</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/dd_main.jpg" alt="대시보드 — 업종별 현황"/><br/><sub>대시보드 — 업종별 현황</sub></td>
-<td width="50%"><img src="assets/projects/dd_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 지역 수출이 나빠지면 기업의 은행 거래(대출·예금)가 언제, 어떻게 달라지는지 통계로 검증<br/>
-> 5인 팀 · 담당: 여신·업종 분석, 대시보드<br/>
-> **팀 결과**: 수출 경기와 함께 움직인 계정은 요구불예금뿐 (수출 증감률 10%p 하락 시 6개월 뒤 비교 기업보다 약 3.6% 낮음). 나머지 계정은 확인하지 못함
-
-- 법인 패널 전처리와 업종 매핑 검증(은행 업종 ↔ KOSIS 광공업생산지수), 성향점수매칭으로 노출·비노출 법인 비교
-- 담당 파트(여신·업종) 결과: 수출이 꺾일 때 비노출 법인만 운전자금 대출을 줄이는 경향 — 약한 증거(p = 0.094)이고 사전 추세가 의심돼 인과로 해석하지 않음
-- 환율·달력·기준금리·사전 추세 점검마다 실행 전에 설계를 고정하고 사후 분석은 따로 표시, Holm 보정 (분석별 그림 22장)<br/>
-  평가자 의견 — 검정력이 부족한 결과를 "효과가 없다"고 단정하지 않고 "이 표본에서 확인하지 못했다"로 투명하게 해석
-- 결과를 은행 마케팅 담당자용 **법인 고객 마케팅 월보** 웹으로 구현(Vercel, PR 28건), 팀 저장소 4개 정리와 원본 데이터 · 법인 ID 유출 점검
-
-**Stack** · Python · pandas · statsmodels · React 19 · TypeScript · Recharts · Vercel
-
-[![Demo](https://img.shields.io/badge/Demo-live-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://donddok.vercel.app)
-[![Dashboard](https://img.shields.io/badge/GitHub-Dashboard-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Dashboard)
-[![Data](https://img.shields.io/badge/GitHub-Data-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Data)
-[![Docs](https://img.shields.io/badge/GitHub-Docs-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Docs)
-
-</details>
-
-<details>
-<summary><b>💠 One Action</b> — AI 기반 멀티 클라우드 배포·운영 플랫폼 🏆</summary>
-
-<table><tr>
-<td width="50%"><img src="assets/projects/oa_main.jpg" alt="세 환경 동시 배포 현황"/><br/><sub>세 환경 동시 배포 현황</sub></td>
-<td width="50%"><img src="assets/projects/oa_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
-</tr></table>
-
-> 로컬에서 개발한 웹 앱을 AI가 분석·검토해 로컬·AWS·GCP 어디로든 클릭 한 번으로 배포하는 플랫폼<br/>
-> 4인 팀 · 담당: CI/CD 파이프라인과 배포 자동화 · PR 70건 이상 기여<br/>
-> SoftBank 주최 선발 직결형 해커톤 (주제: One Action, Infinite Clouds) · **최우수상**
-
-- **같은 커밋 하나를 세 환경에** — 부산 로컬 k3s · 서울 AWS EKS · 도쿄 GCP GKE<br/>
-  서울·부산 카나리 배포와 판정을 맡음(도쿄는 팀원이 DB 때문에 블루그린 + 사람 승격으로 구성)
-- **AI가 놓친 것을 배포가 잡게** — 응답 검사만으로는 "일부 요청만 실패"를 못 잡는 걸 30% 장애 주입으로 확인하고, Prometheus 에러율 지표를 더해 자동 중단·롤백을 구현. 실제 데모에서 기준 초과 2회 만에 멈추고 이전 버전이 서비스를 유지
-- **PR부터 세 환경 배포까지 1분 47초** — 구간별로 실측해 병목을 찾아 줄임(PR·main 중복 빌드, 배포 도구의 리비전 캐시, 분석 창과 지표 수집 주기 불일치). 캐시는 오히려 20초 느려 되돌림
-- **CI/CD와 GitOps 전 구간 자동화** — PR에서 테스트 · 이미지 빌드 · Trivy 검사, 병합 후 GHCR 푸시 → GitOps 태그 갱신 → Argo CD. AI 검토 통과 없이는 병합이 불가능하도록 커밋 상태를 필수 체크로 강제
-
-**Stack** · GitHub Actions · Argo CD · Argo Rollouts · Kubernetes (EKS · GKE · k3s) · Prometheus · Grafana · Docker · GHCR · Trivy · AWS · GCP
-
-[![App](https://img.shields.io/badge/GitHub-App-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026/sample-app)
-[![GitOps](https://img.shields.io/badge/GitHub-GitOps-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026/gitops)
-[![Infra](https://img.shields.io/badge/GitHub-Infra-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026/oneaction-infra)
-[![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/Crystal-SBHackathon2026)
-
-</details>
-
-<details>
-<summary><b>☀️ 눈치 (Nunchi)</b> — 빛 변화에 대비하는 주행 안내 · 태양광 눈부심 분류 모델 + 운전 시뮬레이터</summary>
+<summary><b>☀️ 눈치</b> — 잘못 울리던 눈부심 경고를 절반 이하로 감소</summary>
 
 <table><tr>
 <td width="50%"><img src="assets/projects/nunchi_main.gif" alt="눈치 드라이브 시연 — 정면 눈부심 판정 · 감속 안내"/><br/><sub>눈치 드라이브 시연 — 정면 눈부심 판정 · 감속 안내</sub></td>
 <td width="50%"><img src="assets/projects/nunchi_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
-> 해가 정면에 낮게 들어오거나 터널을 드나들 때 앞이 잘 안 보이는 순간을 데이터로 먼저 알아채고, 눈부심이 적은 길을 고르거나 미리 대비하게 돕는 머신러닝 프로젝트<br/>
-> 4인 팀 · 담당: 팀장(PM), 태양광 눈부심 분류 모델, 운전 시뮬레이터(FE · BE)
+> 해가 낮게 떠 눈부신 구간을 미리 알려 주는 주행 안내 서비스<br/>
+> <sub>2026.10 ~ 11 · 4인 팀 · 팀장 · AI 모델 · 배포 · 3D 시뮬레이터 담당</sub>
 
-- **태양광 눈부심 분류 모델** — 사진 밝기 특징 12개(OpenCV) + 촬영 시각·위치·방향으로 계산한 해 위치·날씨 6개를 결합한 2단계 로지스틱 회귀(눈부심이 있나? → 심한가?)
-- 71개 실험을 같은 데이터·정답·촬영 단위 교차검증으로 비교 — 평균 F1 **0.640**, 가장 강한 규칙(경계값 학습 규칙, 0.636) 대비 헛경보 7.9 vs 9.5장<br/>
-  학습에 없던 촬영 자료(AI Hub)에서 눈부심 여부 정확도 **0.83 vs 규칙 0.46**(개선 전 2단계 모델, 실험 24) · F1 우위는 미확정이라고 함께 밝힘
-- 데이터 정비 — Mapillary·블랙박스 사진의 시각(UTC 9시간 오차)·방향 보정, 기상청 ASOS 날씨 결합(미래 시각 참조 누수 제거), 라벨 기준표로 판정자 일치도 0.20 → 0.56
-- **운영 API** — FastAPI · Render에 선정 모델 주소(`/predict/glare/photo-g`) 배포, 모델 묶음 SHA-256 고정·CI 자동 검증
-- **운전 시뮬레이터 「눈치 드라이브」** — 대구 달구벌대로·신천대로(지하차도 12곳)를 실제 도로·건물 데이터로 3D 재현, 날짜·시각별 해 위치와 건물 가림 계산
-- 시뮬레이터 화면·휴대폰 카메라(GPS · 나침반)를 선정 모델로 실시간 판정, 대표 코스는 100 m마다 미리 판정해 주행 화면에 안내 · 도로변 전광판 · 지하차도 밝기 전환 체험
-- PM — 노션 문서 체계 · GitHub 조직 · 보고서 · 발표 PPT(65장)와 30분 발표 스크립트 제작, 최종 발표 완료
+- 정상인 길에서도 경고가 울리면 운전자는 알림을 믿지 않게 됩니다. 눈부심이 있는지와 얼마나 심한지를 나눠 판정해, 잘못된 경고를 <b>평균 16.6장 → 7.9장</b>으로 줄였습니다.
+- 대신 심한 눈부심을 잡는 비율은 0.69에서 0.64로 내려갔고, 이 점도 함께 기록했습니다.
+- 대구 도로를 <b>3D 시뮬레이터</b>로 옮겨, 배포된 AI가 주행 화면을 직접 판정하는 모습을 볼 수 있습니다.
 
 **Stack** · Python · scikit-learn · OpenCV · pvlib · FastAPI · Render · React · TypeScript · three.js · zustand · Vercel
 
@@ -389,40 +140,222 @@
 
 </details>
 
+### 그 밖의 프로젝트
+
 <details>
-<summary><b>🐦‍⬛ WhiteEye (백안)</b> — 딥러닝 기반 자금세탁 탐지 지원 서비스 · 과거 거래 재생 모니터링</summary>
+<summary><b>📊 돈독</b> — 확인되지 않은 결과를 단정하지 않은 은행 데이터 분석</summary>
 
 <table><tr>
-<td width="50%"><img src="assets/projects/we_review.png" alt="검토·보고 — 모의 의심거래 보고서와 검토 기준 ①~⑤"/><br/><sub>검토·보고 — 모의 의심거래 보고서 · 검토 기준 ①~⑤ (은행에서 볼 수 없는 기준은 「판단 불가」, 070 은행 시야 화면)</sub></td>
-<td width="50%"><img src="assets/projects/we_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+<td width="50%"><img src="assets/projects/dd_main.jpg" alt="대시보드 — 업종별 현황"/><br/><sub>대시보드 — 업종별 현황</sub></td>
+<td width="50%"><img src="assets/projects/dd_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
 </tr></table>
 
-> 은행 한 곳이 자기 거래만 볼 수 있을 때(최종 시연은 가상 001 은행), 하루 위험도 상위 500건과 근거 · 모의 보고서로 자금세탁방지(AML) 담당자의 검토를 돕는 서비스<br/>
-> 5인 팀 · 2026.12.8 ~ 12.18 · 담당: 서비스 아키텍처, 백엔드 전부, 운영(Kafka · Prometheus · Grafana · SLO · runbook), 화면 6개 개편 · API 연결, CI/CD, 협업 환경<br/>
-> 탐지 모델(GINe + GAN · LightGBM)과 RAG 분석 의견은 팀원 몫 · 시연은 미리 계산한 점수로 과거 거래를 시간순 재생(실시간 탐지 아님)
+> 수출 흐름에 맞춰 은행이 제안할 기업 고객을 고르는 대시보드<br/>
+> <sub>2026.09 ~ 10 · 5인 팀 · 대출 · 업종 분석, 대시보드 담당</sub>
 
-- **과거 거래 재생 파이프라인** — 재생 엔진 → Kafka → scorer · audit 두 소비 그룹, 최소 한 번 전달 + 거래 ID 중복 제거 + watermark로<br/>
-  소비자를 죽였다 살려도 그날 확정 목록이 같게
-- **결과가 맞는지 관측** — 누락 · 중복 · 미래 근거 · 마감 불일치 지표, SLO 3개 · burn rate 알림 · 알림마다 runbook 절, Grafana 운영 · 준법감시 대시보드,<br/>
-  화면에 날짜별 마감 점검(누락 · 중복 · 다음 날 거래 · 마감 차이)
-- **장애 주입 시험** — scorer를 강제로 꺼서 **약 21초 만에 알림**, 재시작 뒤 11초에 회복, 정합성 지표 모두 0 유지 → 회고에서 관측값 없는 구간 오경보를 찾아 고침<br/>
-  (가짜 데이터 · 10분 속도 · 노트북 단일 노드)<br/>
-  실제 합성 데이터(001 은행 9/9, 11,384건)에서도 재생 중 scorer를 꺼서 Kafka에 8,514건이 쌓인 뒤, 재시작 약 10초에 따라잡고 확정 목록 500건이 멈추기 전과 순서까지 같음을 확인
-- **실제 합성 데이터에서 드러난 문제** — 24:00 마감 때 API가 40~80초 멈춤 → 계좌 조회 271만 번이 이벤트 루프 안에서 돌던 것을 찾아<br/>
-  **마감 계산 37.2초 → 4.3초** + 다른 스레드로 · 그 수정이 낳은 다음 날 거래 누출 **119건 → 0**(누출 지표도 같은 기준이라 0으로 나오던 것까지 고침)
-- **은행 시야 빌드** — 서빙 · 확정 목록 · 근거를 한 은행이 볼 수 있는 거래로만(070 시야에서 070 밖 거래 0 / 49,726), 볼 수 없는 기준은 화면에 「판단 불가」로 표시<br/>
-  최종 시연은 001 은행 9/9로 다시 빌드 — 팀원 모델 점수 · 모의 규칙 · RAG 분석 의견 저장본 20건을 연결하고 검증기로 모두 통과 확인
-- **공개 체험 모드** — 로그인 없는 시연 화면을 발표자 키 · 브라우저별 방문자 공간으로 나눠 청중은 재생을 못 바꾸고 각자 의견만 저장
-- **CI/CD** — PR마다 단위 테스트 + 진짜 Kafka로 하루 재생하는 통합 테스트, main은 GHCR 커밋 태그 이미지 발행 · 승인 배포 · 헬스체크 실패 시 이전 이미지 복구 스크립트<br/>
-  (클라우드 서버 배포는 하지 않음 — 시연은 로컬 Docker Compose를 Tailscale로 공개하고 화면은 Vercel)
+- 수출이 줄면 기업의 대출도 달라지는지 분석했습니다. 차이를 잡아낼 확률이 39%뿐이라, '효과 없음' 대신 <b>'확정할 수 없다'</b>고 보고했습니다.
+- 공개 화면은 가상 데이터로 만들고, <b>실제 은행 데이터를 켜면 빌드가 실패</b>하게 해 유출을 막았습니다.
 
-**Stack** · Python · FastAPI · Kafka · Docker Compose · Prometheus · Grafana · Alertmanager · OpenTelemetry · Tempo · GitHub Actions · GHCR · React · TypeScript · Vercel
+**Stack** · Python · pandas · statsmodels · React 19 · TypeScript · Recharts · Vercel
 
-[![Site](https://img.shields.io/badge/Site-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-4CAF50?style=flat-square&logo=githubpages&logoColor=white)](https://whiteeye-dl.github.io/)
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_BE)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_FE)
-[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL/WhiteEye-DL_AI)
-[![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/WhiteEye-DL)
+[![Demo](https://img.shields.io/badge/Demo-live-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://donddok.vercel.app)
+[![Dashboard](https://img.shields.io/badge/GitHub-Dashboard-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Dashboard)
+[![Data](https://img.shields.io/badge/GitHub-Data-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Data)
+[![Docs](https://img.shields.io/badge/GitHub-Docs-30363d?style=flat-square&logo=github)](https://github.com/Don-Ddok/Don-Ddok_Docs)
+
+</details>
+
+<details>
+<summary><b>🔔 공지캐치</b> — 한 건이 실패해도 나머지 요약은 지켜 내는 공지 알림 앱</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/nc_main.jpg" alt="UMC 데모데이 부스"/><br/><sub>UMC 데모데이 부스</sub></td>
+<td width="50%"><img src="assets/projects/nc_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 흩어진 대학 공지를 모아 관심 있는 소식을 알려 주는 안드로이드 앱<br/>
+> <sub>2026.06 ~ 08 · 8인 팀 · 서버 3인 중 1명 · 알림 · 마이페이지 · 테스트 담당</sub>
+
+- AI 요약이 한 건만 실패해도 이미 끝난 요약까지 모두 사라졌습니다. <b>한 건씩 따로 저장</b>하게 바꿔, 실패한 건만 다시 처리합니다.
+- 오류가 나도 '성공'으로 뜨던 배포 스크립트를, <b>서버가 실제로 떠 있는지 확인</b>하게 고쳤습니다.
+- 단위 테스트 125개 중 119개를 작성했습니다.
+
+**Stack** · Spring Boot 4.1 · Java 21 · FCM · Docker · GitHub Actions
+
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/notice-catch/NoticeCatchBE)
+
+</details>
+
+<details>
+<summary><b>🎯 NowWhat</b> — AI가 꺼져도 멈추지 않는 할 일 추천</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/nowwhat_dashboard.jpg" alt="대시보드 — 점수순 할 일 목록"/><br/><sub>대시보드 — 점수순 할 일 목록</sub></td>
+<td width="50%"><img src="assets/projects/nowwhat_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 할 일이 쌓였을 때 무엇부터 할지 알려 주는 서비스<br/>
+> <sub>2026.07 · 1인 개발</sub>
+
+- 순서를 AI에 모두 맡기면 같은 목록도 결과가 바뀝니다. 그래서 <b>마감 · 중요도 · 예상 시간으로 순서를 먼저 정하고</b>, AI는 상위 5개만 다듬어 이유를 설명합니다.
+- AI가 꺼지거나 늦어도 <b>규칙으로 정한 순서가 그대로</b> 나옵니다. 이 상황까지 포함해 테스트 91개를 붙였습니다.
+
+**Stack** · Spring Boot 4.1 · Java 21 · React 19 · TypeScript · Tailwind CSS · Ollama
+
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/NowWhat_web)
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/NowWhat_was)
+
+</details>
+
+<details>
+<summary><b>📖 온점</b> — AI가 답을 못 해도 멈추지 않는 주관식 채점</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/onjeom_main.jpg" alt="오늘의 학습 — 지문 문제 풀이"/><br/><sub>오늘의 학습 — 지문 문제 풀이</sub></td>
+<td width="50%"><img src="assets/projects/onjeom_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 주관식 답을 AI가 채점하고 맞춤 학습을 짜 주는 문해력 학습 서비스<br/>
+> <sub>2026.03 ~ 06 · 5인 팀 · 팀장 · AI 모델 · 채점 담당</sub>
+
+- AI 점수는 흔들릴 수 있어 <b>키워드 점수와 함께</b> 쓰고, 문제 유형마다 비중을 다르게 했습니다. AI 점수를 읽지 못하면 키워드 점수로 대신합니다.
+- 8GB GPU에서도 학습할 수 있는 가벼운 방식(QLoRA)으로 <b>채점용 언어 모델을 직접 학습</b>했습니다.
+- 사람이 매긴 점수와 얼마나 같은지는 아직 확인하지 못했습니다.
+
+**Stack** · FastAPI · Qwen2.5 · QLoRA · ChromaDB · kiwipiepy · Spring Boot
+
+[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomAI)
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomBE)
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/OnjeomAI/OnjeomFE)
+
+</details>
+
+<details>
+<summary><b>🧭 진로온</b> — 진단부터 결과까지, 프론트 코드의 약 78%를 작성</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/jinro_result.jpg" alt="탐색형 진단 결과 화면"/><br/><sub>탐색형 진단 결과 화면 (시연용 샘플 데이터)</sub></td>
+<td width="50%"><img src="assets/projects/jinro_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 성향과 역량을 진단해 맞는 전공을 추천하는 서비스<br/>
+> <sub>2026.03 ~ 12 · 6인 팀 · 주제 제안 · 프론트엔드 메인</sub>
+
+- 진단을 시작해 결과를 받기까지의 화면을 맡아, <b>1학기 프론트 코드의 약 78%</b>를 썼습니다.
+- 2학기에는 탐색형 진단 화면을 새로 만들어 서버에 연결했고, 화면에서 하던 <b>점수 계산은 서버로</b> 옮기고 있습니다.
+
+**Stack** · React 19 · TypeScript · Vite · Zustand · Vercel
+
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/JinroOn/JOFE)
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/JinroOn/JOBE)
+
+</details>
+
+<details>
+<summary><b>🎓 설스터디</b> — 10일 만에 만든 멘토 · 멘티 학습 관리 서비스 🏆</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/seol_main.jpg" alt="멘티 — 타이머 · 과제 제출"/><br/><sub>멘티 — 타이머 · 과제 제출</sub></td>
+<td width="50%"><img src="assets/projects/seol_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 멘토와 멘티가 계획부터 피드백까지 주고받는 학습 관리 서비스<br/>
+> <sub>2026.02 · 7인 팀 · 백엔드 2인 중 1명 · 블레이버스 해커톤 **베스트 팀워크상**</sub>
+
+- 10일 동안 백엔드 2명이 API 65개를 만들었고, <b>플래너부터 피드백까지의 API와 서버 배포</b>를 맡았습니다.
+- 과제 사진의 원하는 위치에 핀을 찍어 피드백을 남기는 기능을 만들었습니다.
+- 발표 1시간 전 서비스가 멈춰 다시 켜서 복구했지만 원인은 찾지 못했습니다. 이때부터 <b>확인하고 되돌릴 방법</b>을 먼저 만듭니다.
+
+**Stack** · Spring Boot 4.0 · Java 21 · AWS · Docker · GitHub Actions · FCM · Swagger
+
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/BlaybusHackathon/BlaybusBE)
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/BlaybusHackathon/BlaybusFE)
+
+</details>
+
+<details>
+<summary><b>🛡️ 낙상 지킴이 (AudioFallCare)</b> — 소리로 낙상을 감지해 보호자에게 알리는 서비스</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/afc_main.jpg" alt="보호자 앱 — 소리 감지 기록"/><br/><sub>보호자 앱 — 소리 감지 기록</sub></td>
+<td width="50%"><img src="assets/projects/afc_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 집 안의 소리를 AI가 듣고 낙상이 의심되면 보호자에게 알리는 서비스<br/>
+> <sub>2026.01 ~ 02 · 5인 팀 · 팀장 · AI 서버 · 백엔드 담당 · 범일정보 인턴</sub>
+
+- 소리를 받아 <b>3초마다 AI가 낙상인지 판정</b>하고, 보호자 앱으로 알림이 가게 연결했습니다.
+- 알림이 실패해도 사고 기록은 남도록 <b>저장과 알림을 나눴습니다.</b>
+- 혼자 알던 오류와 배포 방법을 문서로 정리해 팀에 공유했습니다.
+
+**Stack** · Spring Boot 3.5 · Java 17 · PyTorch · FastAPI · PostgreSQL · Docker · FCM
+
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_was)
+[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_ai)
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/AudioFallCare/AudioFallCare_web)
+
+</details>
+
+<details>
+<summary><b>📋 협업 게시판</b> — 권한 없는 변경을 막은 실시간 협업 도구</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/board_main.gif" alt="게시판 동작 시연"/><br/><sub>게시판 동작 시연</sub></td>
+<td width="50%"><img src="assets/projects/board_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 게시판 · 칸반 · 공동 편집 · AI 글쓰기 도우미를 묶은 협업 서비스<br/>
+> <sub>2026.01 ~ 02, 이후 개인 확장 · 1인 개발 · 범일정보 인턴 과제</sub>
+
+- 처음에는 권한이 없는 사람도 남의 화면을 바꿀 수 있는 구조였습니다. <b>권한 확인과 저장이 끝난 뒤에만</b> 변경을 알리게 고쳤습니다.
+- API 약 60개와 테이블 16개를 설계부터 구현까지 혼자 맡았습니다.
+
+**Stack** · Spring Boot 3.2 · Java 17 · React 18 · TypeScript · MySQL · WebSocket/STOMP · Flyway · Ollama
+
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/board_web)
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/FAITRUEE/board_was)
+
+</details>
+
+<details>
+<summary><b>💡 이 코드, 어디서 왔니?</b> — AI가 짠 코드의 출처를 남기는 방법 설계</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/gca_lineage.png" alt="계보 그래프 데모"/><br/><sub>계보 그래프 데모</sub></td>
+<td width="50%"><img src="assets/projects/gca_experiments.png" alt="GCA 서명 실험 — 위변조를 잡아 RISKY 판정"/><br/><sub>서명 시뮬레이터 — 위변조 탐지 실험</sub></td>
+</tr></table>
+
+> AI가 만든 코드가 어떤 모델과 요청에서 나왔는지 추적하는 시스템 제안<br/>
+> <sub>2026.01 ~ 03 · 2인 팀 · 공동 기획 · 데모 개발 · 바이브 코딩 AI 공모전</sub>
+
+- 나중에 AI 코드인지 알아내는 방식은 불안정해, <b>만들어지는 순간에 기록하고 서명</b>하는 방법을 설계했습니다.
+- 문서만으로는 와닿지 않아, <b>직접 눌러 보는 데모 3종</b>을 만들어 공개했습니다.
+
+**Stack** · HTML · JavaScript
+
+[![Demo](https://img.shields.io/badge/Demo-GitHub_Pages-16283C?style=flat-square&logo=github)](https://vibe-coding-research.github.io/vibe-coding-improvement/)
+[![Docs](https://img.shields.io/badge/GitHub-Docs-30363d?style=flat-square&logo=github)](https://github.com/vibe-coding-research/vibe-coding-improvement)
+
+</details>
+
+<details>
+<summary><b>📚 Let's Study Now</b> — 함께 공부할 사람을 바로 찾는 실시간 스터디룸</summary>
+
+<table><tr>
+<td width="50%"><img src="assets/projects/lsn_main.jpg" alt="오픈 스터디 — 바로 참여할 방 찾기"/><br/><sub>오픈 스터디 — 바로 참여할 방 찾기</sub></td>
+<td width="50%"><img src="assets/projects/lsn_arch.jpg" alt="시스템 구조"/><br/><sub>시스템 구조</sub></td>
+</tr></table>
+
+> 함께 공부할 사람을 찾아 실시간으로 모이는 스터디 서비스<br/>
+> <sub>2025.09 ~ 12 · 6인 팀 · 팀장 · 프론트엔드 메인</sub>
+
+- 나가기를 눌러도 다시 방에 들어와지는 문제가 있었습니다. 자동 재연결이 원인임을 찾아, <b>일부러 나간 경우에는 다시 잇지 않게</b> 고쳤습니다.
+- 팀장으로 PR 125건을 병합하고, <b>프론트 코드의 약 60%</b>를 작성했습니다.
+
+**Stack** · React 18 · TypeScript · Spring Boot 3.2 · WebSocket/STOMP · Azure MySQL · AWS S3
+
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/Let-s-Study-Now/Let-s-Study-Now_web)
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/Let-s-Study-Now/Let-s-Study-Now_was)
 
 </details>
 
