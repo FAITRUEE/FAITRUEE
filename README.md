@@ -47,7 +47,7 @@
 | 2026.03~06 | 📖&nbsp;온점 | 영남대 인공지능 | 5인 | AI&nbsp;·&nbsp;Backend&nbsp;(팀장) |
 | 2026.06~07 | 🎯&nbsp;NowWhat | 영남대 AI 부트캠프 | 1인 | Fullstack |
 | 2026.07~08 | 🔔&nbsp;공지캐치 | UMC 10기 | 8인 | Backend |
-| 2026.09~ | 🏙️&nbsp;타운시그널&nbsp;🏆 | 영남대 AI서비스프로젝트 | 5인 | CTO&nbsp;·&nbsp;AI&nbsp;·&nbsp;배포 |
+| 2026.09~12 | 🏙️&nbsp;타운시그널&nbsp;🏆 | 영남대 AI서비스프로젝트 | 5인 | CTO&nbsp;·&nbsp;AI&nbsp;·&nbsp;배포 |
 | 2026.09~10 | 📊&nbsp;돈독 | iM뱅크 아카데미 9기 | 5인 | Data&nbsp;Analysis&nbsp;·&nbsp;Dashboard |
 | 2026.10 | 💠&nbsp;One&nbsp;Action&nbsp;🏆 | SoftBank Hackathon 2026 | 4인 | CI/CD&nbsp;·&nbsp;Deployment |
 | 2026.10~11 | ☀️&nbsp;눈치 | iM뱅크 아카데미 9기 | 4인 | AI&nbsp;·&nbsp;Fullstack&nbsp;(팀장) |
@@ -287,7 +287,7 @@
 > 조건을 입력하면 받을 수 있는 창업 지원금을 예산으로 환산하고, 그 예산으로 유리한 서울 행정동을 거꾸로 추천
 
 - Spring 뼈대를 FastAPI 구조(api · batch · common)로 교체하고 배포 파이프라인 직접 구축
-- CI 통과 커밋만 ECR → EC2 자동 배포(30회 중 28회 성공), 헬스체크 실패 시 직전 버전으로 자동 롤백<br/>
+- CI 통과 커밋만 ECR → EC2 자동 배포(31회 중 29회 성공), 헬스체크 실패 시 직전 버전으로 자동 롤백<br/>
   첫 배포의 SSH 타임아웃을 계기로 배포 중에만 러너 IP 개방 · 최소 권한 IAM
 - 배치가 예측 결과(425개 동 × 100개 업종)를 미리 계산하고 요청 시엔 조회만 하는 구조 설계
 - 매출 예측(XGBoost 분위수 회귀) — R² 0.94, 지난 분기 값 그대로보다 오차 13%↓
@@ -297,7 +297,9 @@
 
 **Stack** · Python · FastAPI · XGBoost · PostgreSQL · React · Docker · GitHub Actions · AWS (ECR · EC2)
 
-[![Demo](https://img.shields.io/badge/Demo-live-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://town-signal.vercel.app)
+<sub>2026.12.18 서버 운영 종료 — 실제 화면과 결과는 최종 발표 자료에 있습니다</sub>
+
+[![Slides](https://img.shields.io/badge/Slides-%EC%B5%9C%EC%A2%85%20%EB%B0%9C%ED%91%9C-2b6cb0?style=flat-square)](https://github.com/Town-Signal/TownSignalServer/blob/develop/docs/presentations/2026-11-29_final.pdf)
 [![Server](https://img.shields.io/badge/GitHub-Server-30363d?style=flat-square&logo=github)](https://github.com/Town-Signal/TownSignalServer)
 [![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/Town-Signal/TownSignalFE)
 
