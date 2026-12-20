@@ -26,10 +26,35 @@
 
 <sub>사진을 누르면 자세한 설명이 펼쳐집니다.</sub>
 
+<div align="center">
+
+<a href="#user-content-p-oneaction"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_oneaction.webp" /><img src="assets/grid/oneaction.webp" width="49%" alt="One Action — 고장 난 배포를 30초 만에 스스로 중단 · 최우수상(1위)" /></picture></a>
+<a href="#user-content-p-whiteeye"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_whiteeye.webp" /><img src="assets/grid/whiteeye.webp" width="49%" alt="WhiteEye — 서버를 멈추던 계산을 37.2초 → 4.3초로" /></picture></a>
+<a href="#user-content-p-townsignal"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_townsignal.webp" /><img src="assets/grid/townsignal.webp" width="49%" alt="타운시그널 — 부풀려진 AI 점수를 걸러 낸 동네 추천 · 장려상" /></picture></a>
+<a href="#user-content-p-nunchi"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_nunchi.webp" /><img src="assets/grid/nunchi.webp" width="49%" alt="눈치 — 잘못 울리던 눈부심 경고를 절반 이하로" /></picture></a>
+<br/>
+<a href="#user-content-p-donddok"><img src="assets/grid/donddok.webp" width="143" alt="돈독 — 확인 안 된 결과를 단정하지 않은 분석" /></a>
+<a href="#user-content-p-noticecatch"><img src="assets/grid/noticecatch.webp" width="143" alt="공지캐치 — 한 건이 실패해도 나머지 요약은 유지" /></a>
+<a href="#user-content-p-nowwhat"><img src="assets/grid/nowwhat.webp" width="143" alt="NowWhat — AI가 꺼져도 멈추지 않는 추천" /></a>
+<a href="#user-content-p-onjeom"><img src="assets/grid/onjeom.webp" width="143" alt="온점 — AI가 답을 못 해도 이어지는 채점" /></a>
+<a href="#user-content-p-jinroon"><img src="assets/grid/jinroon.webp" width="143" alt="진로온 — 진단부터 결과까지 이은 전공 추천" /></a>
+<a href="#user-content-p-seolstudy"><img src="assets/grid/seolstudy.webp" width="143" alt="설스터디 — 10일 만에 만든 학습 관리 서비스 · 베스트 팀워크상" /></a>
+<a href="#user-content-p-audiofallcare"><img src="assets/grid/audiofallcare.webp" width="143" alt="낙상 지킴이 — 알림이 실패해도 사고 기록은 유지" /></a>
+<a href="#user-content-p-board"><img src="assets/grid/board.webp" width="143" alt="협업 게시판 — 권한 없는 변경을 막은 협업 도구" /></a>
+<a href="#user-content-p-lineage"><img src="assets/grid/lineage.webp" width="143" alt="이 코드, 어디서 왔니? — AI가 짠 코드에 출처를 남기는 설계" /></a>
+<a href="#user-content-p-letsstudynow"><img src="assets/grid/letsstudynow.webp" width="143" alt="Let&#x27;s Study Now — 나가기 오류를 고친 실시간 스터디룸" /></a>
+
+</div>
+
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_oneaction.webp" /><img src="assets/album/oneaction.webp" width="93%" align="middle" alt="One Action — 고장 난 배포를 30초 만에 스스로 멈추는 시스템. 커밋 하나로 서울 · 도쿄 · 부산에 동시 배포. 2026.10 · 4인 팀 · 배포 자동화 · 최우수상(1위)" /></picture></summary>
+<summary><b>프로젝트 설명 14개 모아 보기</b></summary>
 
 <br/>
+
+<details>
+<summary><b>One Action</b> · 고장 난 배포를 30초 만에 스스로 중단</summary>
+
+<h3 id="p-oneaction">One Action</h3>
 
 > 커밋 하나로 서울 · 도쿄 · 부산 세 곳에 동시에 배포하는 시스템<br/>
 > <sub>2026.10 · 4인 팀 · 배포 자동화 담당 (AI 검토와 AWS 인프라는 팀원) · SoftBank Hackathon 2026 **최우수상(1위)**</sub>
@@ -47,14 +72,14 @@
 
 <p align="center"><img src="assets/projects/oa_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_whiteeye.webp" /><img src="assets/album/whiteeye.webp" width="93%" align="middle" alt="WhiteEye — 서버를 멈추던 계산을 37.2초 → 4.3초로 단축. 은행의 자금세탁 검토를 돕는 서비스. 2026.12 · 5인 팀 · 서버 · 모니터링 · 화면" /></picture></summary>
+<summary><b>WhiteEye</b> · 서버를 멈추던 계산을 37.2초 → 4.3초로</summary>
 
-<br/>
+<h3 id="p-whiteeye">WhiteEye</h3>
 
 > 은행의 하루 거래에서 먼저 검토할 500건을 골라 주는 자금세탁 검토 지원 서비스<br/>
 > <sub>2026.12 · 5인 팀 · 서버 · 모니터링 · 화면 담당 (탐지 모델과 AI 분석 의견은 팀원)</sub>
@@ -75,14 +100,14 @@
 <p align="center"><img src="assets/projects/we_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/we_review.png" alt="검토·보고 — 모의 의심거래 보고서와 검토 기준 ①~⑤" width="70%"/><br/><sub>검토·보고 — 모의 의심거래 보고서 · 검토 기준 ①~⑤ (은행에서 볼 수 없는 기준은 「판단 불가」, 070 은행 시야 화면)</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_townsignal.webp" /><img src="assets/album/townsignal.webp" width="93%" align="middle" alt="타운시그널 — 부풀려진 AI 점수를 걸러 내고 믿을 수 있는 모델만 적용. 예비 창업자에게 맞는 서울 동네 추천. 2026.09 ~ 12 · 5인 팀 · CTO · AI 모델 · 배포 · 장려상" /></picture></summary>
+<summary><b>타운시그널</b> · 부풀려진 AI 점수를 걸러 낸 동네 추천</summary>
 
-<br/>
+<h3 id="p-townsignal">타운시그널</h3>
 
 > 매출과 폐업을 예측해 예비 창업자에게 맞는 서울 동네를 추천하는 서비스<br/>
 > <sub>2026.09 ~ 12 · 5인 팀 · CTO · AI 모델 · 배포 담당 · 2026 Y.A.B 해커톤 **장려상**</sub>
@@ -101,14 +126,14 @@
 
 <p align="center"><img src="assets/projects/ts_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_nunchi.webp" /><img src="assets/album/nunchi.webp" width="93%" align="middle" alt="눈치 — 잘못 울리던 눈부심 경고를 절반 이하로 감소. 눈부신 구간을 미리 알려 주는 주행 안내. 2026.10 ~ 11 · 4인 팀 · 팀장 · AI 모델 · 배포" /></picture></summary>
+<summary><b>눈치</b> · 잘못 울리던 눈부심 경고를 절반 이하로</summary>
 
-<br/>
+<h3 id="p-nunchi">눈치</h3>
 
 > 해가 낮게 떠 눈부신 구간을 미리 알려 주는 주행 안내 서비스<br/>
 > <sub>2026.10 ~ 11 · 4인 팀 · 팀장 · AI 모델 · 배포 · 3D 시뮬레이터 담당</sub>
@@ -128,14 +153,14 @@
 <p align="center"><img src="assets/projects/nunchi_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/nunchi_main.gif" alt="눈치 드라이브 시연 — 정면 눈부심 판정 · 감속 안내" width="70%"/><br/><sub>눈치 드라이브 시연 — 정면 눈부심 판정 · 감속 안내</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_donddok.webp" /><img src="assets/album/donddok.webp" width="93%" align="middle" alt="돈독 — 확인되지 않은 결과를 단정하지 않은 은행 데이터 분석. 2026.09 ~ 10 · 5인 팀 · 분석 · 대시보드" /></picture></summary>
+<summary><b>돈독</b> · 확인 안 된 결과를 단정하지 않은 분석</summary>
 
-<br/>
+<h3 id="p-donddok">돈독</h3>
 
 > 수출 흐름에 맞춰 은행이 제안할 기업 고객을 고르는 대시보드<br/>
 > <sub>2026.09 ~ 10 · 5인 팀 · 대출 · 업종 분석, 대시보드 담당</sub>
@@ -153,14 +178,14 @@
 <p align="center"><img src="assets/projects/dd_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/dd_main.jpg" alt="대시보드 — 업종별 현황" width="70%"/><br/><sub>대시보드 — 업종별 현황</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_noticecatch.webp" /><img src="assets/album/noticecatch.webp" width="93%" align="middle" alt="공지캐치 — 한 건이 실패해도 나머지 요약은 지켜 내는 공지 알림 앱. 2026.06 ~ 08 · 8인 팀 · 서버" /></picture></summary>
+<summary><b>공지캐치</b> · 한 건이 실패해도 나머지 요약은 유지</summary>
 
-<br/>
+<h3 id="p-noticecatch">공지캐치</h3>
 
 > 흩어진 대학 공지를 모아 관심 있는 소식을 알려 주는 안드로이드 앱<br/>
 > <sub>2026.06 ~ 08 · 8인 팀 · 서버 3인 중 1명 · 알림 · 마이페이지 · 테스트 담당</sub>
@@ -176,14 +201,14 @@
 <p align="center"><img src="assets/projects/nc_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/nc_main.jpg" alt="UMC 데모데이 부스" width="70%"/><br/><sub>UMC 데모데이 부스</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_nowwhat.webp" /><img src="assets/album/nowwhat.webp" width="93%" align="middle" alt="NowWhat — AI가 꺼져도 멈추지 않는 할 일 추천. 2026.07 · 1인 개발" /></picture></summary>
+<summary><b>NowWhat</b> · AI가 꺼져도 멈추지 않는 추천</summary>
 
-<br/>
+<h3 id="p-nowwhat">NowWhat</h3>
 
 > 할 일이 쌓였을 때 무엇부터 할지 알려 주는 서비스<br/>
 > <sub>2026.07 · 1인 개발</sub>
@@ -198,14 +223,14 @@
 
 <p align="center"><img src="assets/projects/nowwhat_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_onjeom.webp" /><img src="assets/album/onjeom.webp" width="93%" align="middle" alt="온점 — AI가 답을 못 해도 멈추지 않는 주관식 채점. 2026.03 ~ 06 · 5인 팀 · 팀장 · AI 모델" /></picture></summary>
+<summary><b>온점</b> · AI가 답을 못 해도 이어지는 채점</summary>
 
-<br/>
+<h3 id="p-onjeom">온점</h3>
 
 > 주관식 답을 AI가 채점하고 맞춤 학습을 짜 주는 문해력 학습 서비스<br/>
 > <sub>2026.03 ~ 06 · 5인 팀 · 팀장 · AI 모델 · 채점 담당</sub>
@@ -222,14 +247,14 @@
 
 <p align="center"><img src="assets/projects/onjeom_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_jinroon.webp" /><img src="assets/album/jinroon.webp" width="93%" align="middle" alt="진로온 — 진단부터 결과까지, 1학기 프론트 코드의 약 78%를 작성. 2026.03 ~ 12 · 6인 팀 · 프론트엔드" /></picture></summary>
+<summary><b>진로온</b> · 진단부터 결과까지 이은 전공 추천</summary>
 
-<br/>
+<h3 id="p-jinroon">진로온</h3>
 
 > 성향과 역량을 진단해 맞는 전공을 추천하는 서비스<br/>
 > <sub>2026.03 ~ 12 · 6인 팀 · 주제 제안 · 프론트엔드 메인</sub>
@@ -244,14 +269,14 @@
 
 <p align="center"><img src="assets/projects/jinro_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_seolstudy.webp" /><img src="assets/album/seolstudy.webp" width="93%" align="middle" alt="설스터디 — 10일 만에 만든 멘토 · 멘티 학습 관리 서비스. 2026.02 · 7인 팀 · 백엔드 · 베스트 팀워크상" /></picture></summary>
+<summary><b>설스터디</b> · 10일 만에 만든 학습 관리 서비스</summary>
 
-<br/>
+<h3 id="p-seolstudy">설스터디</h3>
 
 > 멘토와 멘티가 계획부터 피드백까지 주고받는 학습 관리 서비스<br/>
 > <sub>2026.02 · 7인 팀 · 백엔드 2인 중 1명 (GitHub Actions 배포 자동화는 팀원) · 블레이버스 해커톤 **베스트 팀워크상**</sub>
@@ -268,14 +293,14 @@
 <p align="center"><img src="assets/projects/seol_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/seol_main.jpg" alt="멘티 — 타이머 · 과제 제출" width="70%"/><br/><sub>멘티 — 타이머 · 과제 제출</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_audiofallcare.webp" /><img src="assets/album/audiofallcare.webp" width="93%" align="middle" alt="낙상 지킴이 — 알림이 실패해도 사고 기록은 남는 낙상 감지. 2026.01 ~ 02 · 5인 팀 · 팀장 · AI 서버 · 백엔드" /></picture></summary>
+<summary><b>낙상 지킴이</b> · 알림이 실패해도 사고 기록은 유지</summary>
 
-<br/>
+<h3 id="p-audiofallcare">낙상 지킴이</h3>
 
 > 집 안의 소리를 AI가 듣고 낙상이 의심되면 보호자에게 알리는 서비스<br/>
 > <sub>2026.01 ~ 02 · 5인 팀 · 팀장 · AI 서버 · 백엔드 담당 · 범일정보 인턴</sub>
@@ -292,14 +317,14 @@
 
 <p align="center"><img src="assets/projects/afc_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_board.webp" /><img src="assets/album/board.webp" width="93%" align="middle" alt="협업 게시판 — 권한 없는 변경을 막은 실시간 협업 도구. 2026.01 ~ 02 · 1인 개발 · 범일정보 인턴" /></picture></summary>
+<summary><b>협업 게시판</b> · 권한 없는 변경을 막은 협업 도구</summary>
 
-<br/>
+<h3 id="p-board">협업 게시판</h3>
 
 > 게시판 · 칸반 · 공동 편집 · AI 글쓰기 도우미를 묶은 협업 서비스<br/>
 > <sub>2026.01 ~ 02, 이후 개인 확장 · 1인 개발 · 범일정보 인턴 과제</sub>
@@ -315,14 +340,14 @@
 <p align="center"><img src="assets/projects/board_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/board_main.gif" alt="게시판 동작 시연" width="70%"/><br/><sub>게시판 동작 시연</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_lineage.webp" /><img src="assets/album/lineage.webp" width="93%" align="middle" alt="이 코드, 어디서 왔니? — AI가 짠 코드의 출처를 남기는 방법 설계. 2026.01 ~ 03 · 2인 팀 · 공동 기획 · 데모" /></picture></summary>
+<summary><b>이 코드, 어디서 왔니?</b> · AI가 짠 코드에 출처를 남기는 설계</summary>
 
-<br/>
+<h3 id="p-lineage">이 코드, 어디서 왔니?</h3>
 
 > AI가 만든 코드가 어떤 모델과 요청에서 나왔는지 추적하는 시스템 제안<br/>
 > <sub>2026.01 ~ 03 · 2인 팀 · 공동 기획 · 데모 개발 · 바이브 코딩 AI 공모전</sub>
@@ -337,14 +362,14 @@
 
 <p align="center"><img src="assets/projects/gca_experiments.png" alt="GCA 서명 실험 — 위변조를 잡아 RISKY 판정" width="100%"/><br/><sub>서명 시뮬레이터 — 위변조 탐지 실험</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/album/m_letsstudynow.webp" /><img src="assets/album/letsstudynow.webp" width="93%" align="middle" alt="Let&#x27;s Study Now — 나가도 다시 들어와지던 오류를 고친 실시간 스터디룸. 2025.09 ~ 12 · 6인 팀 · 팀장 · 프론트엔드" /></picture></summary>
+<summary><b>Let's Study Now</b> · 나가기 오류를 고친 실시간 스터디룸</summary>
 
-<br/>
+<h3 id="p-letsstudynow">Let's Study Now</h3>
 
 > 함께 공부할 사람을 찾아 실시간으로 모이는 스터디 서비스<br/>
 > <sub>2025.09 ~ 12 · 6인 팀 · 팀장 · 프론트엔드 메인</sub>
@@ -360,7 +385,9 @@
 <p align="center"><img src="assets/projects/lsn_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/lsn_main.jpg" alt="오픈 스터디 — 바로 참여할 방 찾기" width="70%"/><br/><sub>오픈 스터디 — 바로 참여할 방 찾기</sub></p>
 
-<br/>
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
+
+</details>
 
 </details>
 
