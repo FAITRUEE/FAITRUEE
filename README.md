@@ -13,9 +13,9 @@
 
 <br/>
 
-<a href="https://faitruee-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%2013%EA%B0%9C%20%EB%B3%B4%EA%B8%B0-2b6cb0?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
+<a href="https://faitruee-portfolio.vercel.app"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-2b6cb0?style=for-the-badge&logo=vercel&logoColor=white" alt="포트폴리오 바로가기" /></a>
 &nbsp;
-<a href="https://faitruee.github.io/ai-workflow/"><img src="https://img.shields.io/badge/AI%20Workflow-Claude%20Code%20%EC%8A%A4%ED%82%AC%2012%EC%A2%85-58a6ff?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0d1117" alt="AI Workflow" /></a>
+<a href="https://faitruee.github.io/ai-workflow/"><img src="https://img.shields.io/badge/%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%8A%A4%ED%82%AC%20%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="클로드 스킬 바로가기" /></a>
 
 </div>
 
