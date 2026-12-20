@@ -1,17 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:2b6cb0&height=220&section=header&text=%EC%9D%B4%EC%84%B1%EC%A7%84&fontSize=72&fontColor=ffffff&stroke=58a6ff&strokeWidth=1&animation=fadeIn)
-
-<img src="https://render.gitanimals.org/farms/FAITRUEE?loading" />
+<picture><source media="(max-width: 600px)" srcset="assets/terminal-mobile.svg" /><img src="assets/terminal.svg" width="100%" alt="이성진, 백엔드 · DevOps 개발자. 팀의 시간을 아끼는 인프라를 만듭니다." /></picture>
 
 <br/><br/>
-
-**팀워크를 중요시하는 개발자입니다.**<br/>
-함께 만들어가는 과정에서 더 좋은 결과가 나온다고 믿습니다.
-
-🎓 영남대학교 컴퓨터공학과 4학년 &nbsp;·&nbsp; 📍 대구
-
-<br/>
 
 <a href="https://faitruee-portfolio.vercel.app"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-2b6cb0?style=for-the-badge&logo=vercel&logoColor=white" alt="포트폴리오 바로가기" /></a>
 &nbsp;
@@ -23,20 +14,48 @@
 
 ## ⚙️ Tech Stack
 
-| 분야 | 기술 |
-|:---:|---|
-| **Backend** | ![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=f89820) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=6DB33F) ![Spring Security](https://img.shields.io/badge/Spring%20Security-0d1117?style=flat-square&logo=springsecurity&logoColor=6DB33F) ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688) ![JPA](https://img.shields.io/badge/JPA-0d1117?style=flat-square&logo=hibernate&logoColor=59666C) ![JWT](https://img.shields.io/badge/JWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=ffffff) |
-| **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![three.js](https://img.shields.io/badge/three.js-0d1117?style=flat-square&logo=threedotjs&logoColor=ffffff) |
-| **AI · Data** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![pandas](https://img.shields.io/badge/pandas-0d1117?style=flat-square&logo=pandas&logoColor=ffffff) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![Transformers](https://img.shields.io/badge/Transformers%20·%20QLoRA-0d1117?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=ffffff) ![Qwen](https://img.shields.io/badge/Qwen2.5-0d1117?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=5C3EE8) |
-| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1) ![MariaDB](https://img.shields.io/badge/MariaDB-0d1117?style=flat-square&logo=mariadb&logoColor=003545) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1) ![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=FF4438) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=flat-square&logo=kubernetes&logoColor=326CE5) ![Argo CD](https://img.shields.io/badge/Argo%20CD-0d1117?style=flat-square&logo=argo&logoColor=EF7B4D) ![Argo Rollouts](https://img.shields.io/badge/Argo%20Rollouts-0d1117?style=flat-square&logo=argo&logoColor=EF7B4D) ![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF) ![Prometheus](https://img.shields.io/badge/Prometheus-0d1117?style=flat-square&logo=prometheus&logoColor=E6522C) ![Grafana](https://img.shields.io/badge/Grafana-0d1117?style=flat-square&logo=grafana&logoColor=F46800) ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff) ![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=flat-square&logo=firebase&logoColor=FFCA28) |
-| **Collaboration** | ![Notion](https://img.shields.io/badge/Notion-0d1117?style=flat-square&logo=notion&logoColor=ffffff) ![Slack](https://img.shields.io/badge/Slack-0d1117?style=flat-square&logo=slack&logoColor=E01E5A) ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=ffffff) |
+<div align="center">
+
+<img src="assets/cards/tech_devops.webp" width="410" alt="DevOps: Docker, Kubernetes, Argo CD, Argo Rollouts, AWS, GitHub Actions, Prometheus, Grafana, Vercel, Firebase" />
+<img src="assets/cards/tech_ai.webp" width="410" alt="AI · Data: Python, PyTorch, pandas, scikit-learn, Transformers · QLoRA, Ollama, Qwen2.5, OpenCV" />
+<img src="assets/cards/tech_backend.webp" width="410" alt="Backend: Java, Spring Boot, Spring Security, FastAPI, JPA, JWT" />
+<img src="assets/cards/tech_frontend.webp" width="410" alt="Frontend: TypeScript, React, Vite, Tailwind CSS, JavaScript, three.js" />
+<img src="assets/cards/tech_database.webp" width="410" alt="Database: MySQL, MariaDB, PostgreSQL" />
+<img src="assets/cards/tech_collab.webp" width="410" alt="Collaboration: Notion, Slack, GitHub" />
+
+</div>
 
 <br/>
 
 ## 🛠 Projects
 
-<sub>▼ 프로젝트 이름을 누르면 상세 내용이 펼쳐집니다.</sub>
+<div align="center">
+
+<a href="https://github.com/Crystal-SBHackathon2026"><img src="assets/cards/oneaction.webp" width="410" alt="One Action — 고장 난 배포를 30초 만에 스스로 멈추는 시스템. 커밋 하나로 서울 · 도쿄 · 부산에 동시 배포. 2026.10 · 4인 팀 · 배포 자동화 · 최우수상(1위)" /></a>
+<a href="https://github.com/WhiteEye-DL"><img src="assets/cards/whiteeye.webp" width="410" alt="WhiteEye — 서버를 멈추던 계산을 37.2초 → 4.3초로 단축. 은행의 자금세탁 검토를 돕는 서비스. 2026.12 · 5인 팀 · 서버 · 모니터링 · 화면" /></a>
+<a href="https://github.com/Town-Signal/TownSignalServer"><img src="assets/cards/townsignal.webp" width="410" alt="타운시그널 — 부풀려진 AI 점수를 걸러 내고 믿을 수 있는 모델만 적용. 예비 창업자에게 맞는 서울 동네 추천. 2026.09 ~ 12 · 5인 팀 · CTO · AI 모델 · 배포 · 장려상" /></a>
+<a href="https://github.com/Nunchi-ML"><img src="assets/cards/nunchi.webp" width="410" alt="눈치 — 잘못 울리던 눈부심 경고를 절반 이하로 감소. 눈부신 구간을 미리 알려 주는 주행 안내. 2026.10 ~ 11 · 4인 팀 · 팀장 · AI 모델 · 배포" /></a>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/Don-Ddok/Don-Ddok_Dashboard"><img src="assets/cards/donddok.webp" width="410" alt="돈독 — 확인되지 않은 결과를 단정하지 않은 은행 데이터 분석. 2026.09 ~ 10 · 5인 팀 · 분석 · 대시보드" /></a>
+<a href="https://github.com/notice-catch/NoticeCatchBE"><img src="assets/cards/noticecatch.webp" width="410" alt="공지캐치 — 한 건이 실패해도 나머지 요약은 지켜 내는 공지 알림 앱. 2026.06 ~ 08 · 8인 팀 · 서버" /></a>
+<a href="https://github.com/FAITRUEE/NowWhat_was"><img src="assets/cards/nowwhat.webp" width="410" alt="NowWhat — AI가 꺼져도 멈추지 않는 할 일 추천. 2026.07 · 1인 개발" /></a>
+<a href="https://github.com/OnjeomAI/OnjeomAI"><img src="assets/cards/onjeom.webp" width="410" alt="온점 — AI가 답을 못 해도 멈추지 않는 주관식 채점. 2026.03 ~ 06 · 5인 팀 · 팀장 · AI 모델" /></a>
+<a href="https://github.com/JinroOn/JOFE"><img src="assets/cards/jinroon.webp" width="410" alt="진로온 — 진단부터 결과까지, 프론트 코드의 약 78%를 작성. 2026.03 ~ 12 · 6인 팀 · 프론트엔드" /></a>
+<a href="https://github.com/BlaybusHackathon/BlaybusBE"><img src="assets/cards/seolstudy.webp" width="410" alt="설스터디 — 10일 만에 만든 멘토 · 멘티 학습 관리 서비스. 2026.02 · 7인 팀 · 백엔드 · 베스트 팀워크상" /></a>
+<a href="https://github.com/AudioFallCare/AudioFallCare_was"><img src="assets/cards/audiofallcare.webp" width="410" alt="낙상 지킴이 — 소리로 낙상을 감지해 보호자에게 알리는 서비스. 2026.01 ~ 02 · 5인 팀 · 팀장 · AI 서버 · 백엔드" /></a>
+<a href="https://github.com/FAITRUEE/board_was"><img src="assets/cards/board.webp" width="410" alt="협업 게시판 — 권한 없는 변경을 막은 실시간 협업 도구. 2026.01 ~ 02 · 1인 개발 · 범일정보 인턴" /></a>
+<a href="https://github.com/vibe-coding-research/vibe-coding-improvement"><img src="assets/cards/lineage.webp" width="410" alt="이 코드, 어디서 왔니? — AI가 짠 코드의 출처를 남기는 방법 설계. 2026.01 ~ 03 · 2인 팀 · 공동 기획 · 데모" /></a>
+<a href="https://github.com/Let-s-Study-Now/Let-s-Study-Now_web"><img src="assets/cards/letsstudynow.webp" width="410" alt="Let&#x27;s Study Now — 함께 공부할 사람을 바로 찾는 실시간 스터디룸. 2025.09 ~ 12 · 6인 팀 · 팀장 · 프론트엔드" /></a>
+
+</div>
+
+<details>
+<summary><b>프로젝트별 자세한 설명 펼치기</b></summary>
+<br/>
 
 ### 대표 프로젝트
 
@@ -359,48 +378,50 @@
 
 </details>
 
+</details>
+
 <br/>
 
 ## 🏆 Awards & Certifications
 
-| 구분 | 내용 | 시기 |
-|---|---|---|
-| 🥇&nbsp;수상 | 2026 블레이버스 MVP 개발 해커톤 **베스트 팀워크상** — 팀 INNOV | 2026.02 |
-| 🥇&nbsp;수상 | SoftBank Hackathon 2026 powered by KOREC & Progate **최우수상(1위)** — 팀 Crystal | 2026.10 |
-| 🥇&nbsp;수상 | 2026 Y.A.B 해커톤 **장려상** — 팀 홈즈시그널(타운시그널)<br/><sub>영남대 첨단AI산업인재양성 부트캠프사업단 · KIAT</sub> | 2026.11 |
-| 📜&nbsp;자격 | **정보처리기사** 필기·실기 합격 | 2026.09 |
-| 📜&nbsp;자격 | **데이터분석 준전문가(ADsP)** 합격 | 2026.11 |
-| 📜&nbsp;자격 | **SQL 개발자(SQLD)** 합격 | 2026.12 |
+<div align="center">
+
+<img src="assets/cards/award1.webp" width="272" alt="2026 Y.A.B 해커톤 장려상 — 팀 홈즈시그널(타운시그널), 2026.11" />
+<img src="assets/cards/award2.webp" width="272" alt="SoftBank Hackathon 2026 최우수상(1위) — powered by KOREC &amp; Progate · 팀 Crystal, 2026.10" />
+<img src="assets/cards/award3.webp" width="272" alt="2026 블레이버스 MVP 개발 해커톤 베스트 팀워크상 — 팀 INNOV, 2026.02" />
+<img src="assets/cards/cert1.webp" width="272" alt="SQLD SQL 개발자, 2026.12" />
+<img src="assets/cards/cert2.webp" width="272" alt="ADsP 데이터분석 준전문가, 2026.11" />
+<img src="assets/cards/cert3.webp" width="272" alt="정보처리기사 필기 · 실기 합격, 2026.09" />
+
+</div>
 
 <br/>
 
 ## 📚 Education & Training
 
-| 기간 | 기관 | 과정 | 내용 |
-|---|---|---|---|
-| 2025.08 | 대구디지털혁신진흥원 | 대구 블록체인 밋업데이<br/>(8h) | 블록체인 개념,<br/>간단한 DApp 개발 |
-| 2026.06~12 | 영남대<br/>첨단AI산업인재양성<br/>부트캠프 | AI 서비스 중급과정<br/>몰입형 45h · 온라인 90h<br/>교과형 9학점 | 몰입형에서 NowWhat,<br/>교과형 AI서비스프로젝트에서<br/>타운시그널 개발 |
-| 2026.08~<br/>2027.02 | iM뱅크 | iM Digital Banker Academy 9기<br/>(972h) | 금융 데이터분석 전문가 양성<br/>(K-Digital Training) |
+<div align="center">
+
+<img src="assets/cards/edu1.webp" width="272" alt="2026.08 ~ 2027.02 iM뱅크 — iM Digital Banker Academy 9기 (972h). 금융 데이터분석 전문가 양성 (K-Digital Training)" />
+<img src="assets/cards/edu2.webp" width="272" alt="2026.06 ~ 12 영남대 첨단AI산업인재양성 부트캠프 — AI 서비스 중급과정 몰입형 45h · 온라인 90h · 교과형 9학점. 몰입형에서 NowWhat, 교과형 AI서비스프로젝트에서 타운시그널 개발" />
+<img src="assets/cards/edu3.webp" width="272" alt="2025.08 대구디지털혁신진흥원 — 대구 블록체인 밋업데이 (8h). 블록체인 개념, 간단한 DApp 개발" />
+
+</div>
 
 <br/>
 
 ## 🙋 Activities
 
-| 기간 | 활동 | 내용 |
-|---|---|---|
-| 2025.09~12 | 점프투게더 교육봉사단 (100h) | 지역아동센터 학생 학습 멘토링 |
-| 2025.10~2026.07 | 경북 연합 공모전 동아리 INNOV | 부원 · 블레이버스 해커톤 참가 |
-
-<br/>
-
-## 📊 Stats
-
 <div align="center">
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FAITRUEE&theme=github_dark" />
-&nbsp;&nbsp;
-<img height="170" src="https://streak-stats.demolab.com?user=FAITRUEE&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=ff6b6b&currStreakLabel=ffffff&sideLabels=8b949e&dates=8b949e" />
+<img src="assets/cards/act1.webp" width="410" alt="2025.10 ~ 2026.07 경북 연합 공모전 동아리 INNOV — 부원 · 블레이버스 해커톤 참가" />
+<img src="assets/cards/act2.webp" width="410" alt="2025.09 ~ 12 점프투게더 교육봉사단 (100h) — 지역아동센터 학생 학습 멘토링" />
 
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2b6cb0,100:0d1117&height=120&section=footer)
+<br/>
+
+<div align="center">
+
+<img src="https://render.gitanimals.org/farms/FAITRUEE" alt="GitAnimals 동물 농장" />
+
+</div>
