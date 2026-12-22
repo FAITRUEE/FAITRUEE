@@ -28,8 +28,6 @@
 
 <div align="center">
 
-<a href="#user-content-p-festival"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_festival.webp" /><img src="assets/grid/festival.webp" width="99%" alt="축제가 없었다면? — 축제가 정말 늘린 매출이 얼마인지 추정하는 서비스 · 진행 중" /></picture></a>
-<br/>
 <a href="#user-content-p-oneaction"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_oneaction.webp" /><img src="assets/grid/oneaction.webp" width="49%" alt="One Action — 고장 난 배포를 30초 만에 스스로 중단 · 최우수상(1위)" /></picture></a>
 <a href="#user-content-p-whiteeye"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_whiteeye.webp" /><img src="assets/grid/whiteeye.webp" width="49%" alt="WhiteEye — 서버를 멈추던 계산을 37.2초 → 4.3초로" /></picture></a>
 <a href="#user-content-p-townsignal"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_townsignal.webp" /><img src="assets/grid/townsignal.webp" width="49%" alt="타운시그널 — 부풀려진 AI 점수를 걸러 낸 동네 추천 · 장려상" /></picture></a>
@@ -45,6 +43,8 @@
 <a href="#user-content-p-board"><img src="assets/grid/board.webp" width="143" alt="협업 게시판 — 권한 없는 변경을 막은 협업 도구" /></a>
 <a href="#user-content-p-lineage"><img src="assets/grid/lineage.webp" width="143" alt="이 코드, 어디서 왔니? — AI가 짠 코드에 출처를 남기는 설계" /></a>
 <a href="#user-content-p-letsstudynow"><img src="assets/grid/letsstudynow.webp" width="143" alt="Let&#x27;s Study Now — 나가기 오류를 고친 실시간 스터디룸" /></a>
+<br/>
+<a href="#user-content-p-festival"><picture><source media="(max-width: 600px)" srcset="assets/grid/m_festival.webp" /><img src="assets/grid/festival.webp" width="99%" alt="축제가 없었다면? — 축제가 정말 늘린 매출이 얼마인지 추정하는 서비스 · 진행 중" /></picture></a>
 
 </div>
 
@@ -52,31 +52,6 @@
 <summary><b>프로젝트 설명 15개 모아 보기</b></summary>
 
 <br/>
-
-<details>
-<summary><b>축제가 없었다면?</b> · 축제가 정말 늘린 매출이 얼마인지 추정 (진행 중)</summary>
-
-<h3 id="p-festival">축제가 없었다면?</h3>
-
-> 경기도 지역축제가 카드 매출을 얼마나 늘렸는지 추정해, 예산과 기획 결정을 돕는 서비스<br/>
-> <sub>2026.12.21 ~ 2027.01.04 (진행 중) · 5인 팀 유희왕 · 서버 · 화면 담당 (축제 · 외부 데이터 구축은 팀원)</sub>
-
-- 축제 전후 매출만 비교하면 주말이나 연휴, 계절 때문에 늘어난 매출까지 축제 효과로 셉니다. 그래서 <b>축제가 없었다면 나왔을 매출</b>을 예측해 실제 매출과 비교합니다.
-- 분석 결과를 검사해 저장하고 보여 주는 <b>조회 API 4개</b>와, 예산 검토서 등 <b>화면 5개</b>의 기초를 만들어 연결했습니다.
-- 지금은 경기도 3D 지도에서 축제를 찾는 첫 화면을 만들고 있습니다. 분석 결과가 나오기 전이라 <b>화면의 축제와 숫자는 모두 예시</b>입니다.
-
-**Stack** · Python · FastAPI · SQLAlchemy · PostgreSQL · React · TypeScript · Vite · three.js · Vercel
-
-[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM/YuGiOhBE)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM/YuGiOhFE)
-[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM/YuGiOhAI)
-[![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM)
-
-<p align="center"><img src="assets/projects/fest_main.jpg" alt="개발 중인 첫 화면 — 경기도 3D 지도에서 축제 찾기 (예시 데이터)" width="100%"/><br/><sub>개발 중인 첫 화면 — 경기도 3D 지도에서 축제 찾기 (예시 데이터)</sub></p>
-
-<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
-
-</details>
 
 <details>
 <summary><b>One Action</b> · 고장 난 배포를 30초 만에 스스로 중단</summary>
@@ -411,6 +386,31 @@
 
 <p align="center"><img src="assets/projects/lsn_arch.jpg" alt="시스템 구조" width="100%"/><br/><sub>시스템 구조</sub><br/><br/>
 <img src="assets/projects/lsn_main.jpg" alt="오픈 스터디 — 바로 참여할 방 찾기" width="70%"/><br/><sub>오픈 스터디 — 바로 참여할 방 찾기</sub></p>
+
+<p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
+
+</details>
+
+<details>
+<summary><b>축제가 없었다면?</b> · 축제가 정말 늘린 매출이 얼마인지 추정 (진행 중)</summary>
+
+<h3 id="p-festival">축제가 없었다면?</h3>
+
+> 경기도 지역축제가 카드 매출을 얼마나 늘렸는지 추정해, 예산과 기획 결정을 돕는 서비스<br/>
+> <sub>2026.12.21 ~ 2027.01.04 (진행 중) · 5인 팀 유희왕 · 서버 · 화면 담당 (축제 · 외부 데이터 구축은 팀원)</sub>
+
+- 축제 전후 매출만 비교하면 주말이나 연휴, 계절 때문에 늘어난 매출까지 축제 효과로 셉니다. 그래서 <b>축제가 없었다면 나왔을 매출</b>을 예측해 실제 매출과 비교합니다.
+- 분석 결과를 검사해 저장하고 보여 주는 <b>조회 API 4개</b>와, 예산 검토서 등 <b>화면 5개</b>의 기초를 만들어 연결했습니다.
+- 지금은 경기도 3D 지도에서 축제를 찾는 첫 화면을 만들고 있습니다. 분석 결과가 나오기 전이라 <b>화면의 축제와 숫자는 모두 예시</b>입니다.
+
+**Stack** · Python · FastAPI · SQLAlchemy · PostgreSQL · React · TypeScript · Vite · three.js · Vercel
+
+[![Backend](https://img.shields.io/badge/GitHub-Backend-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM/YuGiOhBE)
+[![Frontend](https://img.shields.io/badge/GitHub-Frontend-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM/YuGiOhFE)
+[![AI](https://img.shields.io/badge/GitHub-AI-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM/YuGiOhAI)
+[![Org](https://img.shields.io/badge/GitHub-Org-30363d?style=flat-square&logo=github)](https://github.com/YuGiOh-iM)
+
+<p align="center"><img src="assets/projects/fest_main.jpg" alt="개발 중인 첫 화면 — 경기도 3D 지도에서 축제 찾기 (예시 데이터)" width="100%"/><br/><sub>개발 중인 첫 화면 — 경기도 3D 지도에서 축제 찾기 (예시 데이터)</sub></p>
 
 <p align="right"><a href="#-projects">↑ 프로젝트 사진으로</a></p>
 
