@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="assets/album/m_intro.webp" /><img src="assets/album/intro.webp" width="100%" alt="이성진, 백엔드 · DevOps 개발자. 팀의 시간을 아끼는 인프라를 만듭니다. '성공'이라는 표시보다, 직접 확인한 결과를 믿습니다." /></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/album/m_intro.webp" /><img src="assets/album/intro.webp" width="100%" alt="DevOps · AI · 백엔드 개발자 이성진. 팀의 시간을 아끼는 인프라를 만듭니다. '성공'이라는 표시보다, 직접 확인한 결과를 믿습니다." /></picture>
 
 <br/>
 
